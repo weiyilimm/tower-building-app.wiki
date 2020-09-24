@@ -1,6 +1,6 @@
 # Team Organisation
 
-Team Members:
+Team Members: \
 Joe Subbiani - 2377990s@student.gla.ac.uk
 Cameron Martin - 2395521M@student.gla.ac.uk
 Vedant Dube - 2367329D@student.gla.ac.uk
