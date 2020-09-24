@@ -19,3 +19,5 @@ Cameron -
 Vedant -  
 Wei -  
 Ruben -  
+
+## Communication
