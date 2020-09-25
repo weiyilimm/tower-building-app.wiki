@@ -21,3 +21,6 @@ Wei -
 Reuben -  
 
 ## Communication:  
+Wednesday - Reserved for Team Project
+MS Teams channel - Days Work - where we can post everything we've edited and our progress so everyone can stay up to date
+Meet up 1 or 2 other days a week to work on stuff together
