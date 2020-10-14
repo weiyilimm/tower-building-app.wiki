@@ -15,10 +15,10 @@ Agile?
 
 ## Team Roles:  
 Joe - Meeting Chair  
-Cameron - Note Taker/Checker  
+Cameron - Checker  
 Vedant - Product Owner  
 Wei - Lead Demonstrator  
-Reuben - Note Taker/Checker  
+Reuben - Note Taker 
 
 ## Communication:  
 Wednesday - Reserved for Team Project
