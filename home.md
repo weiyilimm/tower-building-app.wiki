@@ -14,11 +14,11 @@ Idrees Mahmood - 2324918M@student.gla.ac.uk
 Agile?  
 
 ## Team Roles:  
-Joe -  
-Cameron -  
-Vedant -  
-Wei -  
-Reuben -  
+Joe - Meeting Chair  
+Cameron - Note Taker/Checker  
+Vedant - Product Owner  
+Wei - Lead Demonstrator  
+Reuben - Note Taker/Checker  
 
 ## Communication:  
 Wednesday - Reserved for Team Project
