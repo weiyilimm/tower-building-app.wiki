@@ -17,12 +17,17 @@ Vedant - created the postGress db, set up Mac for compiling app on Apple
 GROUP TASKS
 
 Everyone create their own branch on GitLab to implement work so far 
+
 Organised team meeting for next week (contacted customer to confirm)
+
 Two meetings on Friday, the first for Joe and Vedant to discuss backend, the second for planning the upcoming customer meeting
 
 INDIVIDUAL TASKS
 
 Joe - make new building model and landscape
+
 Rueben - Try to get phone input implemented on GitLab
+
 Cameron & Wei - create scene transitions on GitLab and get the basic game demo set up
+
 Vedant - continue with the Database, hopefully get a working demo of exporting a JSON file to Unity
