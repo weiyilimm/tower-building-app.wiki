@@ -1,5 +1,5 @@
 Meeting Notes (28/10/20)
-Sprint Length - 2 weeks (ending 11th November)
+Sprint 1 Length (ending 11th November)
 
 1st Sprint Goals
 
