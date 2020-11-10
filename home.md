@@ -11,7 +11,7 @@ Reuben Markoff - 2383199M@student.gla.ac.uk
 Idrees Mahmood - 2324918M@student.gla.ac.uk   
 
 ## Team Structure:  
-Agile?  
+Agile Scrum
 
 ## Team Roles:  
 Joe - Meeting Chair  
@@ -22,5 +22,5 @@ Reuben - Note Taker
 
 ## Communication:  
 Wednesday - Reserved for Team Project
-MS Teams channel - Days Work - where we can post everything we've edited and our progress so everyone can stay up to date
-Meet up 1 or 2 other days a week to work on stuff together
+MS Teams channel - Development and Progress - where we can post everything we've edited and our progress so everyone can stay up to date
+Meet up 1 or 2 other days a week to work on stuff together, decided on Wednesdays
