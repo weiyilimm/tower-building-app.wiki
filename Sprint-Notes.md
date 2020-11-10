@@ -1,7 +1,7 @@
 Meeting Notes (28/10/20)
 Sprint Length - 2 weeks (ending 11th November)
 
-1st Week Goals
+1st Sprint Goals
 
 Joe - Asset design (buttons, interfaces ect)
 
@@ -13,6 +13,6 @@ Reuben - Touch input for camera controls
 
 Vedant - Get PostGress DB set up and connected to backend
 
-2nd Week Goals
+2nd Sprint Goals
 
 Group - Bring together the work from the previous week into a singular project
