@@ -15,12 +15,27 @@ Agile Scrum
 
 ## Team Roles:  
 Joe - Meeting Chair  
-Cameron - Checker  
+Cameron - Note Taker  
 Vedant - Product Owner  
 Wei - Lead Demonstrator  
-Reuben - Note Taker 
+Reuben - Checker
 
 ## Communication:  
-Wednesday - Reserved for Team Project
-MS Teams channel - Development and Progress - where we can post everything we've edited and our progress so everyone can stay up to date
-Meet up 1 or 2 other days a week to work on stuff together, decided on Wednesdays
+#### Wednesday
+ - 30min stand ups to recap everyone's development and progress during the week.
+ - 1hr approx. discussion of plans for the coming week: What we will be working on, what we intend to complete.
+ - Discussion of when everyone is available to do peer programming.
+
+#### Peer Programming
+ - Dependant on when everyone is free. usually a little on Wednesdays. We will also meet up usually 1 or 2 other days during the week on either Tuesday or Friday
+
+#### Microsoft Teams Channels
+ - General - General discussion about the project. where most meetings are held and organised.
+ - Coach - Meetings specifically with our coach and where any important information he needs to relay to us can be posted
+ - Concepts - A place for planning and drafting ideas for product assets. These could include wireframes, button icon and concept models for the product.
+ - Customer - Where meetings are held (*and recorded*) on customer days
+ - Development and Progress - Any development and progress made on the product should be posted here so everyone in the team can stay up to date on what everyone else is getting up to.
+ - Planning - Organisation of meetings, planning for presentations and prep for stand ups, retrospectives and planning poker etc.
+
+#### Microsoft Teams Group Chat with Customers
+ - Teams Chat of 9 people made up of all 5 team members and the 4 customers.
