@@ -1,5 +1,7 @@
 Sprint Retrospective 11th Nov
 
+![image](uploads/08a8d26d634e6160e57c1783a9504deb/image.png)
+
 Issues left open:
 	
 Population Script - This was left unfinished due to a change in the database structure mid way through the sprint, meaning there was not enough time to reformat the script to match the new structure
