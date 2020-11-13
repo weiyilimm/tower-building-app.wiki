@@ -1,6 +1,6 @@
 Sprint Retrospective 11th Nov
 
-![image](uploads/08a8d26d634e6160e57c1783a9504deb/image.png)
+[![image](uploads/08a8d26d634e6160e57c1783a9504deb/image.png)](https://ideaboardz.com/for/Sprint%201%20Retrospective/3516618)
 
 Issues left open:
 	
