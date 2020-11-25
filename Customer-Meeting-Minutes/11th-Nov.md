@@ -11,11 +11,11 @@ Answer - We have plans to implement this but have not yet managed to implement
 Min 25: ADAM 
 Q: Have we tested for performance on the phone demo
 
-Answer: we have not yet done this
+Answer: everything currently appears to run very smoothly but we have not tested extensivley
 
 Follow up: rotation might cause an issue with large objects  
 
-But low poly should reduce loadwork
+But low poly should reduce load
 	
 ADAM - Q: Database is currently localhost, how do we push this to a wider distribution
 
