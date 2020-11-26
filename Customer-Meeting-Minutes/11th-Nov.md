@@ -38,5 +38,4 @@ Min 30: Any ideas for rough pricing?
 
 Answer: probably around 150$ a month for a T1/2 server.
  - provide low cost, medium cost, and high cost plan for server, depending on success of   the project (amount of users).
-	
  - get in touch on teams for any immediate feedback (quicker feedback)
