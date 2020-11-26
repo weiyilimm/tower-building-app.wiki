@@ -1,4 +1,4 @@
-Meeting Notes for 11th November
+# Meeting Notes for 11th November
 
 Min 1-18: Team Powerpoint Demonstration
 
@@ -26,9 +26,9 @@ ADAM - Q: How many people can access the server at one time?
 Answer: depending on the server type and pricing, we could get from 100-1000
 
 Min 27: MARK
-	-	Work shown, has given confidence that we are following the spec
-	-	XP: potentially in the next iteration, look at multiple ways of collecting XP
-	- 	Keep in mind to keep looking for ways to diversify the project - multiple models (more materials to personalise on your buildings) ect
+ - Work shown, has given confidence that we are following the spec
+ - XP: potentially in the next iteration, look at multiple ways of collecting XP
+ - Keep in mind to keep looking for ways to diversify the project - multiple models (more materials to personalise on your buildings) ect
 
 Min 30: What is the main aim for the app?
 	
@@ -37,6 +37,6 @@ Answer - Ideally both self study and Attending classes. Should be a fun and rewa
 Min 30: Any ideas for rough pricing? 
 
 Answer: probably around 150$ a month for a T1/2 server.
--provide low cost, medium cost, and high cost plan for server, depending on success of   the project (amount of users).
+ - provide low cost, medium cost, and high cost plan for server, depending on success of   the project (amount of users).
 	
--get in touch on teams for any immediate feedback (quicker feedback)
+ - get in touch on teams for any immediate feedback (quicker feedback)
