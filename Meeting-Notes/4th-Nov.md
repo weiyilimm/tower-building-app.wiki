@@ -14,7 +14,7 @@ Reuben - camera controls now working through phone input
 
 Vedant - created the postGress db, set up Mac for compiling app on Apple
 
-## GROUP TASKS
+## Group Tasks
 
 Everyone create their own branch on GitLab to implement work so far 
 
@@ -22,7 +22,7 @@ Organised team meeting for next week (contacted customer to confirm)
 
 Two meetings on Friday, the first for Joe and Vedant to discuss backend, the second for planning the upcoming customer meeting
 
-## INDIVIDUAL TASKS
+## Individual Tasks
 
 Joe - make new building model and landscape
 
