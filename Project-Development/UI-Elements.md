@@ -41,6 +41,9 @@ Here is the artboard as of 27/11/2020. You can see each asset has multiple itera
 
 ## Selection
 ### Polling
+When at the stage of having a few different solid designs for a series of assets, it is probably time to collectively gather everyone's opinions on which designs to move forward with. To do this, we set up a polling spreadsheet in Google Sheets where everyone listed their favourite design for each asset.
 
+![image](uploads/98b4d8f7f680a12a408a6f8ccf77b7a6/image.png)
 
 ### Weekly Meeting Discussion
+After taking the poll, during the next meeting, after the stand-up, we all discuss why we choose each option, the benefits and drawbacks of each design and then collectively decide what assets to move forward with. The reason we sit-down and discuss it and decide on the final designs together, rather than just taking the poll at face value, is that people may be choosing the designs with a bias towards aesthetic over functionality or vice versa. When discussing this we can guarantee that we choose something balanced for the best user experience.
