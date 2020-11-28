@@ -11,7 +11,7 @@ Used Text Mesh Pro text instead of normal text for all words, because Text Mesh 
 
 ##Icons
 
-All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put as an image for button, all icons `Texture Type` were changed to `Sprite (2D and UI)" 
+All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put as an image for button, all icons `Texture Type` were changed to `Sprite (2D and UI)`
 
 ##Footer
 
