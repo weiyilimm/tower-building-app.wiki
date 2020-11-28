@@ -2,6 +2,7 @@
 The whole user interface implementation was based on the wireframes. It has 5 different scenes which are start, main scene, clock, friend list and leaderboard. It was built with an aspect ratio of 9:16 which was the most common aspect ratio for most of the mobiles. It came with a resizable window to fit all different range size of mobiles. 
 
 ##ResizableWindow
+
 Added **Canvas Scaler** component in canvas, with a **UI scale mode** of **Scale With  Screen Size** for all scenes.
 
 ##Text Mesh Pro text
