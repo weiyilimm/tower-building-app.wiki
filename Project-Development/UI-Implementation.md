@@ -19,7 +19,10 @@ Used for `canvas` in every scene, it was implemented for the 4 core scenes. `Hor
 
 The `ChangeClickImage` script was created and stored in `scripts/UI`, it was put in every button in the footer to achieve switching to different scenes. All scenes were dragged and put into `File -> Build Settings`, the indexes beside the scene in each row showed the number of each specific scene which can be used as `SceneManage.LoadScene(index)` in the script. 
 
+`Bottom Center` constraint was used to make sure it always stick to the bottom no matter what screen size the phone is.
+
 ## Stop Watch
 Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
 Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
+
