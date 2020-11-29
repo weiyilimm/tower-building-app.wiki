@@ -3,7 +3,7 @@ The whole user interface implementation was based on the wireframes. It has 5 di
 
 ## ResizableWindow
 
-Added **Canvas Scaler** component in canvas, with a **UI scale mode** of **Scale With  Screen Size** for all scenes.
+Added `Canvas Scaler` component in canvas, with a `UI scale mode` of `Scale With  Screen Size` for all scenes.
 
 ## Text Mesh Pro text
 
