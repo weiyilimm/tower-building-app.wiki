@@ -11,17 +11,15 @@ Used Text Mesh Pro text instead of normal text for all words, because Text Mesh 
 
 ## Icons
 
-All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put as an image for button, all icons `Texture Type` were changed to `Sprite (2D and UI)`
+All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put it as an image in the button, all icons `Texture Type` were changed to `Sprite (2D and UI)`
 
 ## Footer
 
 Used for `canvas` in every scene, it was implemented for the 4 core scenes. `Horizontal Layout Group` component was used to make sure all buttons were placed in horizontal position. `Content Size Fitter` was used to make sure it fitted in the minimum size with no empty space.   
 
-<!--
-## Adding Buttons
+The `ChangeClickImage` script was created and stored in `scripts/UI`, it was put in every button in the footer to achieve switching to different scenes. All scenes were dragged and put into `File -> Build Settings`, the indexes beside the scene in each row showed the number of each specific scene which can be used as `SceneManage.LoadScene(index)` in the script. 
 
+## Stop Watch
+Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
-## Implementing Custom Icons
-
-## Scripting Buttons
--->
+Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
