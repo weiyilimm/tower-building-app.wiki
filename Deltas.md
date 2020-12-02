@@ -34,3 +34,27 @@
  - Created swappable object materials
  - Created scalable objects
 
+## Customer Day 3
+#### Joe - 12
+ - Made terrain
+ - made UI assets
+ - worked with Reuben on camera movement
+ - created skybox, lighting and adjusted camera settings
+#### Wei - 12
+ - Integrated functioning UI elements
+ - Created button functionality
+ - Began open stack cluster
+#### Reuben - 12
+ - Integrated camera movement into main app
+ - Created camera rotation feature
+ - Developed good UX for camera
+ - +3
+#### Vedant - 12
+ - created a working database
+ - created a functional backend
+ - created tests for the backend
+#### Cameron - 12
+ - created foundation for building customisation
+ - can read from files to customise buildings
+ - created user class to store xp and building information
+
