@@ -19,7 +19,8 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 
 ### Geography and History
 - [ ] Globe, water is windows and walls and continents  
-- [x] Greek Parthenon  
+- [x] Greek Parthenon 
+- [ ] Greek Parthenon destroyed   
 - [ ] Japanese house  
 
 ### Languages
