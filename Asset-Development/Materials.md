@@ -25,9 +25,10 @@
 ## Gradient Materials (bottom to top)
  - light blue and purple
  - red and yellow
- - green and yellow
- - black and yellow
+ - dark green and light green
+ - navy and purple
  - black and red
+ - navy and light blue
  - rainbow
 
 ## Special One Off Materials
