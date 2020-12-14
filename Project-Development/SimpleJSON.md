@@ -1,5 +1,7 @@
 # SimpleJSON - How we read and modify JSON files
 
+[[_TOC_]]
+
 ## How to install
 Link to [SimpleJSON](https://github.com/Bunny83/SimpleJSON) by [Bunny83](https://github.com/Bunny83)  
 Clone the repository or download it from GitHub into your Unity project under the following path:
