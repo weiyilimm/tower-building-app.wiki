@@ -14,15 +14,13 @@ Another advantage of using a low poly design, is it is very simple and puts a lo
 
 ## Trees
 To scatter trees across the map it is a lot of effort to model a tree and manually duplicate and move it across the map. Fortunately, blender is built in with a hair particle system. This system can randomly distribute duplicates of an object across the plane of an object. Initially these objects will perpendicular (parallel to the normal) of the plane.  
-![image](uploads/bc01a0bc39a8f9be98b427a74a90d94f/image.png)
-
 To modify this we need to set the objects velocity in the upwards direction (z) to a reasonable value e.g 0.4m/s.
-![image](uploads/c8a966f40cbfd8b4560110e9804eca0f/image.png)
 
-Now we have our objects distributed across the map, however is the objects will be uniformly distributed.
-![image](uploads/d911e2fb944adb6c8cfbfad124bc60d9/image.png)
+![image](uploads/dbf2d38c1d8f21c6b35ee1b6be9afcd7/image.png)
 
-Ideally we want the objects to be less dense around the middle, where the buildings will be, and more dense around the edges of the map on the hills. The way we modify the density is by using a feature called weight painting. Weight painting allows you to create a heat map which specifies the density of the objects. 0 (blue) means no trees at all, 1 (red) means use the maximum density.  ![image](uploads/b05cda41905773419c809f9f0da77527/image.png)
+Now we have our objects distributed across the map, however is the objects will be uniformly distributed. Ideally we want the objects to be less dense around the middle, where the buildings will be, and more dense around the edges of the map on the hills. The way we modify the density is by using a feature called weight painting. Weight painting allows you to create a heat map which specifies the density of the objects. 0 (blue) means no trees at all, 1 (red) means use the maximum density.
+
+![image](uploads/6f47d9e5e231129537afbd109504892e/image.png)
 
 ## Baking in the shadows
 The lighting in most game engines (including Unity) tends to be very limited. The shadows cast tend to be minimal if there at all. You can see this demonstrated using Blenders real time render engine Eevee.  
