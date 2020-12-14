@@ -1,6 +1,8 @@
 # UI Asset Development
 The UI assets are being created in Adobe Illustrator CC 2017
 
+[[_TOC_]]
+
 ## Planning
 Before creating anything related to the user interface, we had to come up with a plan for how the app would look and function. During a meeting at the beginning of the project we discussed the MVP - minimal viable product - using a list of requirements:
  - Must have
