@@ -1,11 +1,48 @@
-# Blender Modelling
+The process of modelling the terrain and buildings in blender
 
-## Terrain
-### trees
-### sculpting terrain
+[[_TOC_]]
 
-## Buildings
+# Terrain
+## Sculpting terrain
+The aesthetic of the app is to be very friendly, minimalistic and low poly (simplistic geometry). There were a few iterations of the terrain during its development. Out first attempt at a low poly triangular landscape was too simplistic and jagged. To compensate for this we tried a very smooth curvy surface, with rolling hills, however this looked too smooth and perfect, like plastic. Finally we settled on low poly design with much more detail, on a bigger map.
+
+![image](uploads/91741aceeb9f796697dc916888e5e9d0/image.png)
+
+To sculpt the terrain we just use Blenders sculpt mode utilising Dynamic Topology which modified the actual mesh of the object, appose to just moving around the existing vertices. This allows us to add and remove detail to create bigger and smaller triangles for a good low poly design.
+
+Another advantage of using a low poly design, is it is very simple and puts a lot less load on a computer to render it compared with a very smooth mesh with many more vertices.
+
+## Trees
+To scatter trees across the map it is a lot of effort to model a tree and manually duplicate and move it across the map. Fortunately, blender is built in with a hair particle system. This system can randomly distribute duplicates of an object across the plane of an object. Initially these objects will perpendicular (parallel to the normal) of the plane.  
+![image](uploads/bc01a0bc39a8f9be98b427a74a90d94f/image.png)
+
+To modify this we need to set the objects velocity in the upwards direction (z) to a reasonable value e.g 0.4m/s.
+![image](uploads/c8a966f40cbfd8b4560110e9804eca0f/image.png)
+
+Now we have our objects distributed across the map, however is the objects will be uniformly distributed.
+![image](uploads/d911e2fb944adb6c8cfbfad124bc60d9/image.png)
+
+Ideally we want the objects to be less dense around the middle, where the buildings will be, and more dense around the edges of the map on the hills. The way we modify the density is by using a feature called weight painting. Weight painting allows you to create a heat map which specifies the density of the objects. 0 (blue) means no trees at all, 1 (red) means use the maximum density.  ![image](uploads/b05cda41905773419c809f9f0da77527/image.png)
+
+## Baking in the shadows
+The lighting in most game engines (including Unity) tends to be very limited. The shadows cast tend to be minimal if there at all. You can see this demonstrated using Blenders real time render engine Eevee.  
+![image](uploads/ec0e0cf6c70d05375b170c923d2a94c6/image.png)
+
+Blender however, has a ray traced renderer, Cycles. Using this render you can *bake* in "real" lighting and shadows into an image. Using this technique we can apply the image to the mesh to have fake shadows that look good. To apply an image to an objects material you need to do something called *unwrapping* the model. When you unwrap a mesh it essentially flattens it out so the image can be mapped onto the mesh. Here is an example of unwrapping a cube:  
+![image](uploads/2e758776028ff076f44a4d993665ceab/image.png)  
+[Reference ^](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblender.stackexchange.com%2Fquestions%2F35203%2Fwhy-does-blender-warp-uv-pelt-when-unwrapping-tight-geometry&psig=AOvVaw0d_SbBsrfMjCIl-uXGMPNo&ust=1608033022466000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJinvPmzze0CFQAAAAAdAAAAABAD)
+
+You can then bake in the shadows to an image and this image can then be applied to a material in blender and/or Unity. In the image below you can see the baked in material in the top left and the image applied as a material to the mesh on the right hand side  
+<!-- 4k baked lighting![baked_lighting](uploads/c0f1f2fef93afea5dd87132aecda5eab/baked_lighting.png) -->
+![image](uploads/7fd06306475a3802468cc491187552ee/image.png)
+
+# Buildings
+## Gathering reference images - Using PureRef
 reference images
-start by having lots of primitives
-Boolean the primitives
+
+## Modelling
+start by having lots of primitives 
+
+## Optimisation 
+Boolean the primitives  
 remove unnecessary faces
