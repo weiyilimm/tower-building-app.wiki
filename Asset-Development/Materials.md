@@ -22,6 +22,14 @@
  - metallic blue
  - metallic green
 
+## Emissive Materials
+ - light blue
+ - purple
+ - red
+ - yellow
+ - light green
+ - white
+
 ## Gradient Materials (bottom to top)
  - light blue and purple
  - red and yellow
