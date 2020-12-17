@@ -15,12 +15,14 @@
  - black
 
 ## Metallic Colours
+ - platinum
  - gold
  - silver
  - copper
  - metallic red
  - metallic blue
  - metallic green
+ - metallic purple
 
 ## Emissive Materials
  - light blue
@@ -31,6 +33,7 @@
  - white
 
 ## Gradient Materials (bottom to top)
+ - black and white
  - light blue and purple
  - red and yellow
  - dark green and light green
@@ -46,3 +49,5 @@
  - hazard stripes - black and yellow
  - green camo
  - Tron style cyberpunk (possible?)
+ - water
+ - lava
