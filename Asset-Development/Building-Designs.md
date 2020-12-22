@@ -30,6 +30,11 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 ### Engineering
 - [ ] MC Escher style stairs
 - [ ] Burj khalifa
+- [ ] Steampunk Cog building
 
 ### Library
  - [ ] Shanghai Trading centre
+
+### Art
+ - [ ] Gimpo Art Hall
+ - [ ] Upgrade ^
