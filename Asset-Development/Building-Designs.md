@@ -21,7 +21,8 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [ ] Globe, water is windows and walls and continents  
 - [x] Greek Parthenon 
 - [ ] Greek Parthenon destroyed   
-- [ ] Japanese house  
+- [ ] Japanese Temple
+- [ ] Volcano
 
 ### Languages
 - [ ] Eiffel Tower  
