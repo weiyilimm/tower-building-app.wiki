@@ -16,7 +16,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
  - [ ] DNA Shaped building  
 
 ### Geography and History
-- [ ] Globe, water is windows and walls and continents  
+- [x] Globe 
 - [x] Greek Parthenon 
 - [x] Greek Parthenon destroyed   
 - [ ] Japanese Temple
