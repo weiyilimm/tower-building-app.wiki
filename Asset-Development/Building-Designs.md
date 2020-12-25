@@ -12,8 +12,9 @@ Some buildings contain multiple similar subjects. These buildings will have mode
  - [x] PC tower
 
 ### Biology and Chemistry
- - [ ] Microscope shaped building  
- - [ ] DNA Shaped building  
+ - [ ] Microscope shaped building
+ - [ ] Helix Building 1  
+ - [ ] DNA Shaped building 2  
 
 ### Geography and History
 - [x] Globe 
@@ -27,7 +28,6 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [x] Japanese Pagoda  
 
 ### Engineering
-- [ ] MC Escher style stairs
 - [ ] Burj Khalifa
 - [ ] Steampunk Cog building
 
@@ -37,3 +37,4 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 ### Art
  - [ ] Gimpo Art Hall
  - [ ] Upgrade ^
+ - [ ] MC Escher style stairs
