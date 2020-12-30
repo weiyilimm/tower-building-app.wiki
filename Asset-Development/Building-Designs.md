@@ -7,7 +7,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
  - [ ] Doofenshmirtz Evil Inc?
  - [ ] Observatory?
  - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
- - [ ] Space shuttle launch tower  
+ - [ ] Space shuttle launch tower  ~
 
 ### Computer Science
  - [ ] Modern Building
@@ -17,7 +17,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 ### Biology and Chemistry
  - [x] Microscope shaped building
  - [x] Helix Building 1  
- - [-] DNA Shaped building 2  
+ - [ ] DNA Shaped building 2 ~
 
 ### Geography and History
 - [x] Globe 
@@ -41,6 +41,6 @@ Some buildings contain multiple similar subjects. These buildings will have mode
  - [ ] Chess Set
 
 ### Art
- - [ ] Gimpo Art Hall
+ - [ ] Gimpo Art Hall ~
  - [ ] Upgrade ^
  - [ ] MC Escher style stairs
