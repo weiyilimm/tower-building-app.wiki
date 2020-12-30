@@ -23,7 +23,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [x] Globe 
 - [x] Greek Parthenon 
 - [x] Greek Parthenon destroyed   
-- [ ] Japanese Temple
+- [x] Japanese Temple
 
 ### Languages
 - [ ] ...
