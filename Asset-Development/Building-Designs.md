@@ -8,7 +8,8 @@ Some buildings contain multiple similar subjects. These buildings will have mode
  - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing)  
 
 ### Computer Science
- - [ ] Big layered black box with wires through and around  
+ - [ ] Big layered black box with wires through and around 
+ - [ ] Retro CRT Monitor 
  - [x] PC tower
 
 ### Biology and Chemistry
