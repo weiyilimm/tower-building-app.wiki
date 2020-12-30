@@ -1,10 +1,11 @@
 # Materials
 
 ## Matt Colours
- - light faded green
+ - light grey/white *
+ - light faded green *
+ - light blue *
+ - red *
  - orange
- - light blue
- - red
  - pink
  - purple
  - cyan
