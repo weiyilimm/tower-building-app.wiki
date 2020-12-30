@@ -17,7 +17,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 ### Biology and Chemistry
  - [x] Microscope shaped building
  - [x] Helix Building 1  
- - [ ] DNA Shaped building 2  
+ - [-] DNA Shaped building 2  
 
 ### Geography and History
 - [x] Globe 
