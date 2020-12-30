@@ -3,13 +3,15 @@
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects
 
 ### Maths and Physics
- - [ ] Doofenshmirtz Evil Inc  
+ - [ ] ...
+ - [ ] Doofenshmirtz Evil Inc?
+ - [ ] Observatory?
+ - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
  - [ ] Space shuttle launch tower  
- - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing)  
 
 ### Computer Science
- - [ ] Big layered black box with wires through and around 
- - [ ] Retro CRT Monitor 
+ - [ ] Modern Building
+ - [ ] Sci-fi Building
  - [x] PC tower
 
 ### Biology and Chemistry
@@ -22,18 +24,21 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [x] Greek Parthenon 
 - [x] Greek Parthenon destroyed   
 - [ ] Japanese Temple
-- [ ] Volcano
 
 ### Languages
+- [ ] ...
 - [ ] Eiffel Tower  
 - [x] Japanese Pagoda  
 
 ### Engineering
-- [ ] Burj Khalifa
+- [ ] ...
 - [ ] Steampunk Cog building
+- [ ] Burj Khalifa
 
-### Library
- - [ ] Shanghai Trading centre
+### Law and Politics
+ - [ ] Court House
+ - [ ] Ministry of Intelligence
+ - [ ] Chess Set
 
 ### Art
  - [ ] Gimpo Art Hall
