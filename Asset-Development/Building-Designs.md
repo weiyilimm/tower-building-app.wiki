@@ -38,7 +38,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 ### Law and Politics
  - [ ] Court House
  - [ ] Ministry of Intelligence
- - [ ] Chess Set ~
+ - [x] Chess Set
 
 ### Art
  - [ ] Gimpo Art Hall ~
