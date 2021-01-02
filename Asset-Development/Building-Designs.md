@@ -26,8 +26,8 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [x] Japanese Temple
 
 ### Languages
-- [ ] ...
 - [x] Eiffel Tower 
+- [ ] ...
 - [x] Japanese Pagoda  
 
 ### Engineering
