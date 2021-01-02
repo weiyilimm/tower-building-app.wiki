@@ -36,7 +36,7 @@ Some buildings contain multiple similar subjects. These buildings will have mode
 - [ ] Burj Khalifa
 
 ### Law and Politics
-- [ ] Court House
+- [x] Court House
 - [ ] Ministry of Intelligence
 - [x] Chess Set
 
