@@ -1,6 +1,10 @@
 # Building designs
 
-Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects
+Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
+Completed Models: 12  
+In Progress: 3  
+Remaining: 14  
+Total: 26  
 
 ### Maths and Physics
 - [ ] Building made up of basic shapes
