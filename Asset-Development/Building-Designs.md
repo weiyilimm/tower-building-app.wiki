@@ -47,4 +47,4 @@ Total: 26
 ### Art
 - [ ] Gimpo Art Hall ~
 - [ ] louvre
-- [ ] MC Escher style stairs
+- [ ] Easel w/ Bob Ross Painting
