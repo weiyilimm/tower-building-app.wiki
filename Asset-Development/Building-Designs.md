@@ -46,5 +46,5 @@ Total: 26
 
 ### Art
 - [ ] Gimpo Art Hall ~
-- [ ] Upgrade ^
+- [ ] louvre
 - [ ] MC Escher style stairs
