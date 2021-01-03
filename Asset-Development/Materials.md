@@ -7,55 +7,56 @@ Every 3 levels = new Metallic and new Emissive
 Every 6 levels = new Special Material
 
 ## Matt Colours
- - 000 light grey/white *
- - 001 light faded green *
- - 002 light blue *
- - 003 red *
- - 004 orange
- - 005 purple 
- - 006 yellow
- - 007 cyan 
- - 008 lilac 
- - 009 pink 
- - 010 dark green 
- - 011 dark blue/navy
- - 012 black 
+ - [x] 000 light grey/white *
+ - [x] 001 light faded green *
+ - [x] 002 light blue *
+ - [x] 003 red *
+ - [x] 004 orange
+ - [x] 005 purple 
+ - [x] 006 yellow
+ - [x] 007 cyan 
+ - [ ] 008 sand
+ - [x] 009 lilac 
+ - [x] 010 pink 
+ - [x] 011 dark green 
+ - [x] 012 dark blue/navy
+ - [x] 013 black 
 
 ## Metallic Colours
- - 100 metallic red
- - 101 metallic blue 
- - 102 metallic green 
- - 103 metallic purple 
- - 104 copper 
- - 105 silver 
- - 106 gold 
- - 107 platinum 
+ - [x] 100 metallic red
+ - [x] 101 metallic blue 
+ - [x] 102 metallic green 
+ - [x] 103 metallic purple 
+ - [x] 104 copper 
+ - [x] 105 silver 
+ - [x] 106 gold 
+ - [x] 107 platinum 
 
 ## Emissive Materials
- - 200 light blue 
- - 201 red 
- - 202 light green 
- - 203 yellow
- - 204 purple
- - 205 white 
+ - [x] 200 light blue 
+ - [x] 201 red 
+ - [x] 202 light green 
+ - [x] 203 yellow
+ - [x] 204 purple
+ - [x] 205 white 
 
 ## Gradient Materials
- - 300 black and white
- - 301 navy and light blue
- - 302 dark green and light green
- - 303 black and red
- - 304 light blue and purple
- - 305 navy and purple
- - 306 red and yellow
- - 307 rainbow
+ - [x] 300 black and white
+ - [x] 301 navy and light blue
+ - [x] 302 dark green and light green
+ - [x] 303 black and red
+ - [x] 304 light blue and purple
+ - [x] 305 navy and purple
+ - [x] 306 red and yellow
+ - [x] 307 rainbow
 
 ## Special One Off Materials
- - 400 red bricks
- - 401 stone bricks 
- - 402 green camo 
- - 403 concrete with leaves 
- - 404 hazard stripes - black and yellow 
- - 405 arctic camo
- - 406 Tron style cyberpunk (possible?) 
- - 407 water
- - 408 lava
+ - [ ] 400 red bricks
+ - [ ]401 stone bricks 
+ - [x] 402 green camo 
+ - [ ] 403 concrete with leaves 
+ - [ ] 404 hazard stripes - black and yellow 
+ - [x] 405 arctic camo
+ - [ ] 406 Tron style cyberpunk (possible?) 
+ - [x] 407 water
+ - [x] 408 lava
