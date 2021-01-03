@@ -52,9 +52,10 @@ Every 6 levels = new Special Material
 ## Special One Off Materials
  - 400 red bricks
  - 401 stone bricks 
- - 402 concrete with leaves 
- - 403 hazard stripes - black and yellow 
- - 404 green camo 
- - 405 Tron style cyberpunk (possible?) 
- - 406 water
- - 407 lava
+ - 402 green camo 
+ - 403 concrete with leaves 
+ - 404 hazard stripes - black and yellow 
+ - 405 arctic camo
+ - 406 Tron style cyberpunk (possible?) 
+ - 407 water
+ - 408 lava
