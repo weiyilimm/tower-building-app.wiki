@@ -7,9 +7,9 @@ Remaining: 13
 Total: 26  
 
 ### Maths and Physics
-- [ ] Building made up of basic shapes
 - [ ] Doofenshmirtz Evil Inc?
 - [ ] Observatory?
+- [x] Building made up of basic shapes
 - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
 - [ ] Space shuttle launch tower  ~
 
