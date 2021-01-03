@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 12  
+Completed Models: 13  
 In Progress: 3  
-Remaining: 14  
+Remaining: 13  
 Total: 26  
 
 ### Maths and Physics
@@ -46,5 +46,5 @@ Total: 26
 
 ### Art
 - [ ] Gimpo Art Hall ~
-- [ ] louvre
+- [x] louvre
 - [ ] Easel w/ Bob Ross Painting
