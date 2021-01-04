@@ -41,7 +41,7 @@ Total: 26
 
 ### Law and Politics
 - [x] Court House
-- [ ] Ministry of Intelligence
+- [x] MI6
 - [x] Chess Set
 
 ### Art
