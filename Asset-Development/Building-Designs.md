@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 15  
+Completed Models: 16  
 In Progress: 3  
-Remaining: 11  
+Remaining: 10  
 Total: 26  
 
 ### Maths and Physics
@@ -20,7 +20,7 @@ Total: 26
 
 ### Biology and Chemistry
 - [x] Helix Building 1  
-- [ ] DNA Shaped building 2 ~
+- [x] DNA Shaped building 2 ~
 - [x] Microscope shaped building
 
 ### Geography and History
