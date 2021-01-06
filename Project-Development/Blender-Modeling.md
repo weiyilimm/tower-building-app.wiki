@@ -41,8 +41,9 @@ Firstly, It is important to gather reference images. If you base a design off of
 ![image](uploads/bc180dfbb738fa95598d8e3992e8f107/image.png)
 
 ## Modelling
-start by having lots of primitives 
+When confronted with a complicated model it can be a little overwhelming to start with. The trick to creating a complex object is to break it down into a series of primitive shapes. Shapes such as cubes, spheres or planes. You can then combine these shapes into the general shape of the object you are trying to model. Once you have the general shape you can start adding detail such as bevelling the edges or emboss/deboss the surface.
+
+After modelling the objects, the next task is to assign materials to the surfaces. As a convention the primary and secondary materials are labelled "1 Primary" and "2 Secondary". These will appear as the first two materials in the list followed by any other materials the object uses. This means in unity we only have to change the first two materials rather than search through for the correct material for each object. Only the primary and secondary materials will be changeable to the user.
 
 ## Optimisation 
-Boolean the primitives  
-remove unnecessary faces
+Some models, directly after being detailed up, will contain many vertices with many faces. If there is too much geometry in a model. On lightweight hardware like mobile devices, a lot of geometry can slow down a device. I sort of learnt the rough limit of detail when developing some early building models. To reduce the load on mobile devices the buildings need to be optimised. This means deleting any unnecessary faces and combining objects together (boolean) to simplify the overall model. Deleting the faces is very straightforward; any faces hidden within a mesh should go, any faces the camera will not see (e.g the underside of overhangs or underneath the building) should also go.
