@@ -55,8 +55,9 @@ Every 6 levels = new Special Material
  - [ ] 401 stone bricks 
  - [x] 402 green camo 
  - [ ] 403 concrete with leaves 
- - [ ] 404 hazard stripes - black and yellow 
- - [x] 405 arctic camo
- - [ ] 406 Tron style cyberpunk (possible?) 
- - [x] 407 water
- - [x] 408 lava
+ - [x] 404 Tron Blue
+ - [ ] 405 hazard stripes - black and yellow 
+ - [x] 406 arctic camo
+ - [x] 407 Tron Red
+ - [x] 408 water
+ - [x] 409 lava
