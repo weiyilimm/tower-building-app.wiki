@@ -35,8 +35,10 @@ You can then bake in the shadows to an image and this image can then be applied 
 ![image](uploads/7fd06306475a3802468cc491187552ee/image.png)
 
 # Buildings
-## Gathering reference images - Using PureRef
-reference images
+## Gathering reference images - Using [PureRef](https://www.pureref.com/)
+Firstly, It is important to gather reference images. If you base a design off of something existing, whether its real or some concept art, you will be able to achieve more accurate or interesting details in your design. It is also important to keep your images in view whilst you work. Having a second monitor is one solution but a better solution (and cheaper) is to use PureRef. This application overlays an art board (a canvas which you can add multiple images to) on top of any other application. This way, on the same screen, you can view multiple images whilst you work.
+
+![image](uploads/bc180dfbb738fa95598d8e3992e8f107/image.png)
 
 ## Modelling
 start by having lots of primitives 
