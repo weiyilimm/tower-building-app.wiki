@@ -15,7 +15,7 @@ Every 6 levels = new Special Material
  - [x] 005 purple 
  - [x] 006 yellow
  - [x] 007 cyan 
- - [ ] 008 sand
+ - [x] 008 sand
  - [x] 009 lilac 
  - [x] 010 pink 
  - [x] 011 dark green 
