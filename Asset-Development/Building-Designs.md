@@ -2,20 +2,19 @@
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
 Completed Models: 16  
-In Progress: 3  
+In Progress: 2
 Remaining: 10  
 Total: 26  
 
 ### Maths and Physics
-- [ ] Doofenshmirtz Evil Inc?
 - [ ] Observatory?
 - [x] Building made up of basic shapes
 - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
 - [ ] Space shuttle launch tower  ~
 
 ### Computer Science
-- [ ] Sir Alwyn Williams Building
 - [ ] Sci-fi Building
+- [ ] Server
 - [x] PC tower
 
 ### Biology and Chemistry
@@ -31,11 +30,11 @@ Total: 26
 
 ### Languages
 - [x] Eiffel Tower 
-- [ ] ...
+- [ ] leaning tower of pisa 
 - [x] Japanese Pagoda  
 
 ### Engineering
-- [ ] ...
+- [ ] crane
 - [ ] Steampunk Cog building
 - [ ] Burj Khalifa
 
@@ -47,4 +46,4 @@ Total: 26
 ### Art
 - [ ] Gimpo Art Hall ~
 - [x] louvre
-- [ ] Easel w/ Bob Ross Painting
+- [ ] mc Escher Stairs Building
