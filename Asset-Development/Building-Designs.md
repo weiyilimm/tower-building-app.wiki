@@ -3,18 +3,19 @@
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
 Completed Models: 16  
 In Progress: 2
-Remaining: 10  
-Total: 26  
+Remaining: 11  
+Total: 27  
 
 ### Maths and Physics
 - [ ] Observatory?
+- [ ] Tron ISO building
 - [x] Building made up of basic shapes
 - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
 - [ ] Space shuttle launch tower  ~
 
 ### Computer Science
 - [ ] Sci-fi Building
-- [ ] Server
+- [ ] ...
 - [x] PC tower
 
 ### Biology and Chemistry
