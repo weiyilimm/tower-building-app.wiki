@@ -8,7 +8,7 @@ Total: 27
 
 ### Maths and Physics
 - [ ] Observatory?
-- [ ] Tron ISO building
+- [ ] Tron ISO building?
 - [x] Building made up of basic shapes
 - [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
 - [ ] Space shuttle launch tower  ~
