@@ -1,5 +1,5 @@
 ## Initial design
-To get the customisation of buildings from a menu three main changes had to be made.
+To get the customisation of buildings from a menu two main changes had to be made.
 1. We needed a new interface for the menu
 2. We needed a way for data to persist between scenes in the app
 
