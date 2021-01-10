@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 16  
+Completed Models: 17  
 In Progress: 2
-Remaining: 11  
+Remaining: 10  
 Total: 27  
 
 ### Maths and Physics
@@ -20,7 +20,7 @@ Total: 27
 
 ### Biology and Chemistry
 - [x] Helix Building 1  
-- [x] DNA Shaped building 2 ~
+- [x] DNA Shaped building 2
 - [x] Microscope shaped building
 
 ### Geography and History
@@ -31,7 +31,7 @@ Total: 27
 
 ### Languages
 - [x] Eiffel Tower 
-- [ ] leaning tower of pisa 
+- [x] leaning tower of pisa 
 - [x] Japanese Pagoda  
 
 ### Engineering
