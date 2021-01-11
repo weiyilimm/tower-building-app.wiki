@@ -21,7 +21,7 @@ To allow us to ssh into Virtual Machine
 
 ### Create A Virtual Machine
 <ol>
-<li>Go to `Compute -> Images</li>
+<li>Go to `Compute -> Images`</li>
 <li>Launch a virtual machine image, in this case `Ubuntu 16.04`</li>
 <li>Follow all the steps to set up, e.g. ram, storage, name</li>
 <li>Once finish, it can be seen in `Compute -> Instances` </li>
