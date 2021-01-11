@@ -27,12 +27,12 @@ To allow us to ssh into Virtual Machine
 <li>Once finish, it can be seen in `Compute -> Instances` </li>
 </ol>
 
-## Installing Gitlab Runner In Virtual Machine
-<ol>
+## Installing GitLab Runner In Virtual Machine
 ### Download Package
+<ol>
 <li>SSH into Virtual Machine</li>
 <li>Download package by pasting `curl -LJO "https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_<arch>.deb"`</li>
 <li>Install the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
 <li>Update the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
-### Register Gitlab Runner
 </ol>
+### Register GitLab Runner
