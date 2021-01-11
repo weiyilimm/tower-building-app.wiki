@@ -26,13 +26,21 @@ Stop watch was created as a main method of gaining EXP for students. Start, stop
 
 Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
 
-## Friend List Scene
+A `Drop Down` component was created for calculating time for specific subject to gain specific building XP. Subjects can be added in `Canvas/Dropdown`, font size can be changed in `Canvas/Dropdown/Label`, the drop down view size can be adjusted in `Canvas/Dropdown/Template`, each row width can be adjusted in `Canvas/Dropdown/Content` and `Canvas/Dropdown/Content/Item`
+
+## Friend List Scene 
 Friend List was created for user to find and add friend from global. In order to make a vertical friend list, `Vertical Layout Group` and `Content Size Fitter` component was added. `Vertical Layout group` adjust the spacing and padding between each row; `Content Size Fitter` makes sure the friend list is in perfect constraint layout. 
 
 Add friend and Unfriend button can be change alternatively by using the `GameObject.SetActive` method in button component.
 
-### Touch Scrolling in Friend List Scene
+### Touch Scrolling 
 A raw image object was created as background image in Canvas, and `Scroll Rect` and `Mask` component was added. `Scroll Rect` helps to achieve touch scrolling; `Mask` helps to show background size of friends but not all friends.
 
-### Search Bar in Friend List Scene
-`Text Mesh Pro - Input Field` was created to let user type words. `
+### Search Bar 
+`Text Mesh Pro - Input Field` was created to let user type words. A erase button was created for user to cancel the input. In order to achieve this, `SearchErase` script was created and use a simple function Erase by replacing input to empty string. 
+
+## Leader Board Scene
+Leader board was created for user to see the ranking amongst all users. The scene is doing the same functionality as Friend List Scene.
+
+## Profile XP
+By clicking the user icon in Main Scene, users are able to enter a specific XP code from friends to achieve more XP. It using a basic User Interface by creating few `Text Mesh Pro Text` and a Input Field for users to type XP code.
