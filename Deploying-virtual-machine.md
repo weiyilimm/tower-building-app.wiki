@@ -27,7 +27,7 @@ To allow us to ssh into Virtual Machine
 <li>Once finish, it can be seen in `Compute -> Instances` </li>
 </ol>
 
-## Installing GitLab Runner In Virtual Machine
+## Installing GitLab Runner In Virtual Machine (Ubuntu)
 ### Download Package
 <ol>
 <li>SSH into Virtual Machine</li>
@@ -37,3 +37,21 @@ To allow us to ssh into Virtual Machine
 </ol>
 
 ### Register GitLab Runner
+We can register as many Runner as we want
+<ol>
+<li>Register GitLab Runner by pasting `sudo gitlab-runner register`</li>
+<li>Enter the URL by pasting `https://stgit.dcs.gla.ac.uk/`</li>
+<li>Get the GitLab token in GitLab from `Settins -> CI/CD -> Runners -> Expand</li>
+<li>Disable the Shared Runner and copy the token from specific runner and paste it</li>
+<li>Write description for the specific Runner</li>
+<li>Create a tag for runner which can be used in YAML file to specify which runner to use</li>
+<li>Set up shell executor by pasting `Shell` </li>
+</ol>
+
+### Create a YAML file
+In this case, we just have to test whether it works by echoing in the YAML file
+<ol>
+<li>Create a `.gitlab-ci.yml` file and push to the project</li>
+<li>Write stages, and each stage as testing, building and deploying</li>
+<li>Push to something to test whether it works</li>
+</ol>
