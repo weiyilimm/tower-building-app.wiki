@@ -21,8 +21,18 @@ The `ChangeClickImage` script was created and stored in `scripts/UI`, it was put
 
 `Bottom Center` constraint was used to make sure it always stick to the bottom no matter what screen size the phone is.
 
-## Stop Watch
+## Stop Watch Scene
 Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
 Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
 
+## Friend List Scene
+Friend List was created for user to find and add friend from global. In order to make a vertical friend list, `Vertical Layout Group` and `Content Size Fitter` component was added. `Vertical Layout group` adjust the spacing and padding between each row; `Content Size Fitter` makes sure the friend list is in perfect constraint layout. 
+
+Add friend and Unfriend button can be change alternatively by using the `GameObject.SetActive` method in button component.
+
+### Touch Scrolling in Friend List Scene
+A raw image object was created as background image in Canvas, and `Scroll Rect` and `Mask` component was added. `Scroll Rect` helps to achieve touch scrolling; `Mask` helps to show background size of friends but not all friends.
+
+### Search Bar in Friend List Scene
+`Text Mesh Pro - Input Field` was created to let user type words. `
