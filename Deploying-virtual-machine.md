@@ -26,3 +26,5 @@ To allow us to ssh into Virtual Machine
 <li>Follow all the steps to set up, e.g. ram, storage, name</li>
 <li>Once finish, it can be seen in `Compute -> Instances` </li>
 </ol>
+
+## Installing Gitlab Runner In Virtual Machine
