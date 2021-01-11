@@ -35,4 +35,5 @@ To allow us to ssh into Virtual Machine
 <li>Install the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
 <li>Update the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
 </ol>
+
 ### Register GitLab Runner
