@@ -37,7 +37,7 @@ To allow us to ssh into Virtual Machine
 </ol>
 
 ### Register GitLab Runner
-We can register as many Runner as we want
+We can register as many Runners as we want
 <ol>
 <li>Register GitLab Runner by pasting `sudo gitlab-runner register`</li>
 <li>Enter the URL by pasting `https://stgit.dcs.gla.ac.uk/`</li>
@@ -53,5 +53,5 @@ In this case, we just have to test whether it works by echoing in the YAML file
 <ol>
 <li>Create a `.gitlab-ci.yml` file and push to the project</li>
 <li>Write stages, and each stage as testing, building and deploying</li>
-<li>Push to something to test whether it works</li>
+<li>Push to Repository to test whether it works</li>
 </ol>
