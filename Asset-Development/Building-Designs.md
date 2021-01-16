@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 18  
+Completed Models: 19  
 In Progress: 2
-Remaining: 8  
+Remaining: 7  
 Total: 26  
 
 ### Maths and Physics
@@ -35,8 +35,8 @@ Total: 26
 
 ### Engineering
 - [x] crane
-- [ ] Steampunk Cog Big Ben
 - [ ] Burj Khalifa
+- [x] Steampunk Cog Big Ben
 
 ### Law and Politics
 - [x] Court House
