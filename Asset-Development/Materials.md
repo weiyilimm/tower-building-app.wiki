@@ -56,7 +56,7 @@ Every 6 levels = new Special Material
  - [x] 402 green camo 
  - [ ] 403 concrete with leaves 
  - [x] 404 Tron Blue
- - [ ] 405 hazard stripes - black and yellow 
+ - [x] 405 hazard stripes - black and yellow 
  - [x] 406 arctic camo
  - [x] 407 Tron Red
  - [x] 408 water
