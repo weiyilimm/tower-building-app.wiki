@@ -51,7 +51,7 @@ Every 6 levels = new Special Material
  - [x] 307 rainbow
 
 ## Special One Off Materials
- - [ ] 400 red bricks
+ - [x] 400 red bricks
  - [ ] 401 stone bricks 
  - [x] 402 green camo 
  - [ ] 403 concrete with leaves 
