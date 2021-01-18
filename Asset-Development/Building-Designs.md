@@ -2,7 +2,7 @@
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
 Completed Models: 19  
-In Progress: 4
+In Progress: 4  
 Remaining: 7  
 Total: 26  
 
