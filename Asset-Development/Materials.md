@@ -46,7 +46,6 @@ Every 6 levels = new Special Material
  - [x] 302 dark green and light green
  - [x] 303 black and red
  - [x] 304 light blue and purple
- - [x] 305 navy and purple
  - [x] 306 red and yellow
  - [x] 307 rainbow
 
