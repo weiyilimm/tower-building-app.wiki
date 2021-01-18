@@ -2,7 +2,7 @@
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
 Completed Models: 19  
-In Progress: 2
+In Progress: 4
 Remaining: 7  
 Total: 26  
 
@@ -13,7 +13,7 @@ Total: 26
 - [ ] Space shuttle launch tower  ~
 
 ### Computer Science
-- [ ] Sci-fi Building
+- [ ] Sci-fi Building ~
 - [ ] Tron Style Building
 - [x] PC tower
 
@@ -35,7 +35,7 @@ Total: 26
 
 ### Engineering
 - [x] crane
-- [ ] Burj Khalifa
+- [ ] Burj Khalifa ~
 - [x] Steampunk Cog Big Ben
 
 ### Law and Politics
