@@ -7,18 +7,18 @@ Remaining: 7
 Total: 26  
 
 ### Maths and Physics
-- [ ] Observatory?
-- [x] Building made up of basic shapes
-- [x] Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
-- [ ] Space shuttle launch tower  ~
+- [ ] 00 Observatory?
+- [x] 01 Building made up of basic shapes
+- [x] 02 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
+- [ ] 03 Space shuttle launch tower  ~
 
 ### Computer Science
-- [ ] Sci-fi Building ~
-- [ ] Tron Style Building
-- [x] PC tower
+- [ ] 10 Sci-fi Building ~
+- [ ] 11 Tron Style Building
+- [x] 12 PC tower
 
 ### Biology and Chemistry
-- [x] Helix Building 1  
+- [x] 0Helix Building 1  
 - [x] DNA Shaped building 2
 - [x] Microscope shaped building
 
