@@ -18,32 +18,32 @@ Total: 26
 - [x] 12 PC tower
 
 ### Biology and Chemistry
-- [x] 0Helix Building 1  
-- [x] DNA Shaped building 2
-- [x] Microscope shaped building
+- [x] 20 Helix Building 1  
+- [x] 21 DNA Shaped building 2
+- [x] 22 Microscope shaped building
 
 ### Geography and History
-- [x] Greek Parthenon 
-- [x] Globe 
-- [x] Greek Parthenon destroyed   
-- [x] Japanese Temple
+- [x] 30 Greek Parthenon  
+- [x] 31 Greek Parthenon Destroyed
+- [x] 32 Globe   
+- [x] 33 Japanese Temple
 
 ### Languages
-- [x] Eiffel Tower 
-- [x] leaning tower of pisa 
-- [x] Japanese Pagoda  
+- [x] 40 Eiffel Tower 
+- [x] 41 Leaning Tower of Pisa 
+- [x] 42 Japanese Pagoda  
 
 ### Engineering
-- [x] crane
-- [ ] Burj Khalifa ~
-- [x] Steampunk Cog Big Ben
+- [x] 50 crane
+- [ ] 51 Burj Khalifa ~
+- [x] 52 Steampunk Cog Big Ben
 
 ### Law and Politics
-- [x] Court House
-- [x] MI6
-- [x] Chess Set
+- [x] 60 Court House
+- [x] 61 MI6
+- [x] 62 Chess Set
 
 ### Art
-- [ ] Gimpo Art Hall ~
-- [x] louvre
-- [ ] mc Escher Stairs Building
+- [ ] 70 Gimpo Art Hall ~
+- [x] 71 Louvre
+- [ ] 72 MC Escher Stairs Building
