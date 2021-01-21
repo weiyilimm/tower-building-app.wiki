@@ -7,3 +7,7 @@
  - issues relating to improving the camera movement. - they were not priority for the next customer day but will be completed in the coming sprint
 
 ## Planning Poker
+ - Customisation from the Menus
+ - Finalise the movement
+ - Finish the last models and materials
+ - Get the backend reading and writing JSON data
