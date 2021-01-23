@@ -35,7 +35,7 @@ Total: 26
 
 ### Engineering
 - [x] 50 crane
-- [ ] 51 Burj Khalifa ~
+- [x] 51 Burj Khalifa ~
 - [x] 52 Steampunk Cog Big Ben
 
 ### Law and Politics
