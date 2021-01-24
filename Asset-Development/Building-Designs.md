@@ -1,16 +1,16 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 19  
-In Progress: 4  
-Remaining: 7  
+Completed Models: 21  
+In Progress: 2  
+Remaining: 5  
 Total: 26  
 
 ### Maths and Physics
 - [ ] 00 Observatory?
 - [x] 01 Building made up of basic shapes
 - [x] 02 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
-- [ ] 03 Space shuttle launch tower  ~
+- [x] 03 Space shuttle launch tower
 
 ### Computer Science
 - [ ] 10 Sci-fi Building ~
@@ -35,7 +35,7 @@ Total: 26
 
 ### Engineering
 - [x] 50 crane
-- [x] 51 Burj Khalifa ~
+- [x] 51 Burj Khalifa
 - [x] 52 Steampunk Cog Big Ben
 
 ### Law and Politics
