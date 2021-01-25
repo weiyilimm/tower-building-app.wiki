@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 21  
+Completed Models: 22  
 In Progress: 2  
-Remaining: 5  
+Remaining: 4  
 Total: 26  
 
 ### Maths and Physics
@@ -13,8 +13,8 @@ Total: 26
 - [x] 03 Space shuttle launch tower
 
 ### Computer Science
-- [ ] 10 Sci-fi Building ~
-- [ ] 11 Tron Style Building
+- [ ] ?
+- [x] 10 Sci-fi Building
 - [x] 12 PC tower
 
 ### Biology and Chemistry
