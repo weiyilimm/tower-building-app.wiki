@@ -51,9 +51,9 @@ Every 6 levels = new Special Material
 
 ## Special One Off Materials
  - [x] 400 red bricks
- - [ ] 401 stone bricks 
+ - [x] 401 stone bricks 
  - [x] 402 green camo 
- - [ ] 403 concrete with leaves 
+ - [x] 403 concrete with leaves 
  - [x] 404 Tron Blue
  - [x] 405 hazard stripes - black and yellow 
  - [x] 406 arctic camo
