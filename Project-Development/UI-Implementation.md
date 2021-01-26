@@ -55,6 +55,10 @@ All the scenes were implemented in the same way to achieve consistency.
 `Canvas/BackButton`\
 It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
 
+#### Buildings
+`Canvas/Buildings`\
+It stores the 3D buildings. Every building is attached to `Rotation.cs` script in order to achieve rotation of the building. It simply rotate the building by increasing the Z axis of rotation of the building. It was initially implemented with swiping rotation, however it did not detect and swipe in the correct rectangle box. Therefore, we changed to automatic rotation instead of touch swiping rotation.
+
 #### Materials 
 `Canvas/Matte`
 `Canvas/Metallic`
