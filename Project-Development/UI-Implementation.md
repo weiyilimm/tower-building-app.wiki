@@ -61,6 +61,4 @@ It simply returns to `BuildingList` Scene when it's being clicked. It is using `
 `Canvas/Emissive`
 `Canvas/Gradient`
 `Canvas/Fancy`\
-Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials.
-The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`.
-In order to change the colour of the primary and secondary of the building, every buttons from materials are attached by a `ColorPicker.cs` script.
+Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`. In order to change the colour of the primary and secondary of the building, every buttons from materials are attached by a `ColorPicker.cs` script.
