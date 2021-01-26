@@ -70,3 +70,5 @@ Each individual material has a primary colour and a secondary colour. User can s
 #### Buildings Selection
 `Canvas/BuildingList/Building`\
 It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
+
+# Problems Experienced during development
