@@ -52,7 +52,7 @@ Building list was created to store all building scenes. The scene is using the T
 All the scenes were implemented in the same way to achieve consistency. 
 
 ##### Back button 
-`Canvas/BackButton`
+`Canvas/BackButton` \
 It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
 
 #### Materials 
