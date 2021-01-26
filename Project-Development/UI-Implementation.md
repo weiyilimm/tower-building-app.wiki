@@ -66,3 +66,7 @@ It stores the 3D buildings. All buildings' scale are not adjusted to avoid incon
 `Canvas/Gradient`
 `Canvas/Fancy`\
 Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`. In order to change the colour of the primary and secondary of the building, every buttons from materials are attached by a `ColorPicker.cs` script. Every button must drag the building into the meshRenderer of `ColorPicker.cs` script component. We can simply press ALT click to show up every component in the hierarchy, click the first button (`Canvas/Matte/PrimaryColors/ColorList/0000`) and press shift and click the last button (`Canvas/Fancy/PrimaryColors/ColorList/4091`), since we only need the buttons so press CTRL to deselect non-button component e.g. PrimaryColors, ColorList, finally we can key in the number of buildings in the scene in the component and drag the buildings from `Buildings/MeshRenderer` into the meshRenderer of `ColorPicker.cs` script component.
+
+#### Buildings Selection
+`Canvas/BuildingList/Building`\
+It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
