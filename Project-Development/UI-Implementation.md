@@ -60,5 +60,5 @@ It simply returns to `BuildingList` Scene when it's being clicked. It is using `
 `Canvas/Metallic`
 `Canvas/Emissive`
 `Canvas/Gradient`
-`Canvas/Fancy`
+`Canvas/Fancy` \n
 Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`.  
