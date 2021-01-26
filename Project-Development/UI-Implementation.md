@@ -1,5 +1,5 @@
 # UI Implementation
-The whole user interface implementation was based on the wireframes. It has 5 different scenes which are start, main scene, clock, friend list and leaderboard. It was built with an aspect ratio of 9:16 which was the most common aspect ratio for most of the mobiles. It came with a resizable window to fit all different range size of mobiles. 
+The whole user interface implementation was based on the wireframes. It has 7 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP and BuildingList. It has 9 building scenes for each individual building. This app consists of 16 scenes in total. It was built with an aspect ratio of 9:16 which was the most common aspect ratio for most of the mobiles. It came with a resizable window to fit all different range size of mobiles. 
 
 ## ResizableWindow
 
@@ -17,12 +17,12 @@ All PNG icons were created by Joe and were stored in `Assets/Materials`. In orde
 
 Used for `canvas` in every scene, it was implemented for the 4 core scenes. `Horizontal Layout Group` component was used to make sure all buttons were placed in horizontal position. `Content Size Fitter` was used to make sure it fitted in the minimum size with no empty space.   
 
-The `ChangeClickImage` script was created and stored in `scripts/UI`, it was put in every button in the footer to achieve switching to different scenes. All scenes were dragged and put into `File -> Build Settings`, the indexes beside the scene in each row showed the number of each specific scene which can be used as `SceneManage.LoadScene(index)` in the script. 
+The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was put in every button in the footer to achieve switching to different scenes. All scenes were dragged and put into `File -> Build Settings`, the indexes beside the scene in each row showed the number of each specific scene which can be used as `SceneManage.LoadScene(index)` in the script. 
 
 `Bottom Center` constraint was used to make sure it always stick to the bottom no matter what screen size the phone is.
 
 ## Stop Watch Scene
-Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
+Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch.cs` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
 Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
 
@@ -40,7 +40,19 @@ A raw image object was created as background image in Canvas, and `Scroll Rect` 
 `Text Mesh Pro - Input Field` was created to let user type words. A erase button was created for user to cancel the input. In order to achieve this, `SearchErase` script was created and use a simple function Erase by replacing input to empty string. 
 
 ## Leader Board Scene
-Leader board was created for user to see the ranking amongst all users. The scene is doing the same functionality as Friend List Scene.
+Leader Board was created for user to see the ranking amongst all users. The scene is doing the same functionality as Friend List Scene.
 
-## Profile XP
+## Profile XP Scene
 By clicking the user icon in Main Scene, users are able to enter a specific XP code from friends to achieve more XP. It using a basic User Interface by creating few `Text Mesh Pro Text` and a Input Field for users to type XP code.
+
+## Bulding List Scene
+Building list was created to store all building scenes. The scene is using the Touch Scrolling feature which implemented in both Friend List and Leader Board scenes as well.
+
+## 9 Building Scenes (Arts, BioChe, ComSci, Eng, Geo, Lan, LawPol, Main, PhyMath)
+All the scenes were implemented in the same way to achieve consistency. 
+
+#### Back button (`Canvas/BackButton`)
+It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
+
+
+
