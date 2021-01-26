@@ -57,7 +57,7 @@ It simply returns to `BuildingList` Scene when it's being clicked. It is using `
 
 #### Buildings
 `Canvas/Buildings`\
-It stores the 3D buildings. Every building is attached to `Rotation.cs` script in order to achieve rotation of the building. It simply rotate the building by increasing the Z axis of rotation of the building. It was initially implemented with swiping rotation, however it did not detect and swipe in the correct rectangle box. Therefore, we changed to automatic rotation instead of touch swiping rotation.
+It stores the 3D buildings. All buildings' scale are not adjusted to avoid inconsistency from Main scene building because the appearance of the materials will be affected by the scale of building, hence the Y and Z axis of position of the building wad adjusted manually. Every building is attached to `Rotation.cs` script in order to achieve rotation of the building. It simply rotate the building by increasing the Z axis of rotation of the building. The rotation speed can be adjusted in the component. It was initially implemented with swiping rotation, however it did not detect and swipe in the correct rectangle box. Therefore, we changed to automatic rotation instead of touch swiping rotation.
 
 #### Materials 
 `Canvas/Matte`
