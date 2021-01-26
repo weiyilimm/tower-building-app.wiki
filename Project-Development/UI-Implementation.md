@@ -52,13 +52,13 @@ Building list was created to store all building scenes. The scene is using the T
 All the scenes were implemented in the same way to achieve consistency. 
 
 ##### Back button 
-`Canvas/BackButton` 
-\It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
+`Canvas/BackButton`\
+It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
 
 #### Materials 
 `Canvas/Matte`
 `Canvas/Metallic`
 `Canvas/Emissive`
 `Canvas/Gradient`
-`Canvas/Fancy`
-\Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`.  
+`Canvas/Fancy`\
+Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`.  
