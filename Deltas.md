@@ -59,7 +59,7 @@
  - created user class to store xp and building information
 
 ## Customer Day 4
-#### Joe - 11
+#### Joe - 12
  - Buildings
  - Materials
  - Start up video
@@ -72,7 +72,7 @@
  - Button sounds
  - Menu music
 
-#### Vedant - 11 
+#### Vedant - 10 
  - Merged the backend
  - Created tests
  - Redid models and relationships to match current plan
