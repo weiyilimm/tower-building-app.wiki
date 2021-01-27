@@ -60,25 +60,26 @@
 
 ## Customer Day 4
 #### Joe - 11
-Buildings
-Materials
+ - Buildings
+ - Materials
+ - Start up video
 
 #### Wei - 14
-Redid the UI to match the Prototype
-Created customisation menu, with material demo functionality
+ - Redid the UI to match the Prototype
+ - Created customisation menu, with material demo functionality
 
 #### Reuben - 10
-Button sounds
-Menu music
+ - Button sounds
+ - Menu music
 
 #### Vedant - 11 
-Merged the backend
-Created tests
-Redid models and relationships to match current plan
+ - Merged the backend
+ - Created tests
+ - Redid models and relationships to match current plan
 
 #### Cameron - 14
-Customisable Buildings
-Change models and materials for building (stored in JSON)
-Created v1 customisation menu
-Structured Code to match backend
+ - Customisable Buildings
+ - Change models and materials for building (stored in JSON)
+ - Created v1 customisation menu
+ - Structured Code to match backend
 
