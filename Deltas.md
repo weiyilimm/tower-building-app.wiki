@@ -58,3 +58,27 @@
  - can read from files to customise buildings
  - created user class to store xp and building information
 
+## Customer Day 4
+#### Joe - 11
+Buildings
+Materials
+
+#### Wei - 14
+Redid the UI to match the Prototype
+Created customisation menu, with material demo functionality
+
+#### Reuben - 10
+Button sounds
+Menu music
+
+#### Vedant - 11 
+Merged the backend
+Created tests
+Redid models and relationships to match current plan
+
+#### Cameron - 14
+Customisable Buildings
+Change models and materials for building (stored in JSON)
+Created v1 customisation menu
+Structured Code to match backend
+
