@@ -7,7 +7,7 @@
  - issues relating to improving the camera movement. - they were not priority for the next customer day but will be completed in the coming sprint
 
 ## Planning Poker
- - Customisation from the Menus - 5hr
- - Finalise the movement - 8hr
- - Finish the last models and materials - until next customer day
- - Get the backend reading and writing JSON data - 10hr
+ - Customisation from the Menus - 5hr - Wei and Cameron
+ - Finalise the movement - 8hr - Reuben
+ - Finish the last models and materials - until next customer day - Joe
+ - Get the backend reading and writing JSON data - 10hr - Vedant, Cameron
