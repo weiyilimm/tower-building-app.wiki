@@ -43,6 +43,8 @@ Firstly, It is important to gather reference images. If you base a design off of
 ## Modelling
 When confronted with a complicated model it can be a little overwhelming to start with. The trick to creating a complex object is to break it down into a series of primitive shapes. Shapes such as cubes, spheres or planes. You can then combine these shapes into the general shape of the object you are trying to model. Once you have the general shape you can start adding detail such as bevelling the edges or emboss/deboss the surface.
 
+![image](uploads/e04b90665d3f9e6d37d8cbb508c085c1/image.png)
+
 After modelling the objects, the next task is to assign materials to the surfaces. As a convention the primary and secondary materials are labelled "1 Primary" and "2 Secondary". These will appear as the first two materials in the list followed by any other materials the object uses. This means in unity we only have to change the first two materials rather than search through for the correct material for each object. Only the primary and secondary materials will be changeable to the user.
 
 ## Optimisation 
