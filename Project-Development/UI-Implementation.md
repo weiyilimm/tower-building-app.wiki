@@ -72,3 +72,5 @@ Each individual material has a primary colour and a secondary colour. User can s
 It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
 
 # Problems Experienced during development
+## 3D buildings in UI
+When I first inserted the building into unity, there was the problem with the UI and building. The building was looking very small in the UI. When I scaled up the building, it changed the appearance of the building's materials which leads to inconsistency between the appearance of building in UI and main scene. Later, I was told by Joe that 
