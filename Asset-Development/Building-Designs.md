@@ -1,9 +1,9 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 22  
-In Progress: 2  
-Remaining: 4  
+Completed Models: 23  
+In Progress: 1  
+Remaining: 3  
 Total: 26  
 
 ![22 Building Models - 26/01/2021](uploads/3b50c14548c7fa2d2906e71572a57f47/0000-1149.mp4)
