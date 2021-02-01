@@ -1,11 +1,31 @@
-# Leader Board
+# Leader Board and Friends
+## Leader Board
+ - read all users from database
+ - sort in unity
 
-# Friends
+## Add Friends
+ - "your scrolling the leader board"
+ - "click plus sign"
+ - send user ID of person you added to
 
-# Customisation Availablity
+## Load Friends
+ - read many to many table filtered by your user name
 
-# Loading Customisation
+# Customisation
+## Customisation Availability
+ - In unity check if you've reached a thresh-hold
+ - unlock the corresponding materials/models
 
-# Saving Customisation
+## Loading Customisation
+
+## Saving Customisation
+
+# Timer
+ - Multiplier done in Unity logic
+ - upload increase in xp to database
 
 # User Codes
+ - user has a column 
+
+## When used
+ - remove from database
