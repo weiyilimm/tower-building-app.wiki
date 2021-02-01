@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Leader Board and Friends
 ## Leader Board
  - read all users from database
