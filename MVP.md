@@ -3,27 +3,29 @@
  [[_TOC_]]
 
 ## Must Have
-### Customisation
- - [ ] Each Building must have a series of models and materials
- - [ ] Central building must have a series of materials and be scalable
+ - [x] Each Building must have a series of models and materials
 
-### UI/UX
- - [ ] Fluid Movement
- - [ ] Ability to easily navigate the world
+ - [x] Fluid Movement
+ - [x] Ability to easily navigate the world
    - Rotation, Movement, Zoom in and out
- - [ ] Easy to navigate menus
+ - [x] Easy to navigate menus
 
-### Friends
  - [ ] Be able to view other peoples worlds
- - [ ] Leader board of people with the most XP
 
-### Other
- -  [ ] A timer that can 
+ - [ ] Authentication
+ - [ ] Stored world data
+ - [ ] Ability to read and write from an on server database
+ - [ ] A study timer to gain XP
 
 ## Should have
- - [ ] Different materials with different textures
+ - [x] Different materials with different textures
+ - [x] Central building must have a series of materials and be scalable
 
 ## Could Have
  - [ ] More than 1 method of getting XP
+   - [ ] XP Codes to share with friends
+ - [ ] Leader board of people with the most XP
 
 ## Would be nice to have
+ - [ ] Users have an avatar
+ - [x] Central building could have multiple tower model designs
