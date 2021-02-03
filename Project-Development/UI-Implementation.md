@@ -73,4 +73,7 @@ It has scrolling feature as well. The buttons use the raw image component to ins
 
 # Problems Experienced during development
 ## 3D buildings in UI
-When I first inserted the building into unity, there was the problem with the UI and building. The building was looking very small in the UI. When I scaled up the building, it changed the appearance of the building's materials which leads to inconsistency between the appearance of building in UI and main scene. Later, I was told by Joe that 
+When I first inserted the building into unity, there was the problem with the UI and building. The building was looking very small in the UI. When I scaled up the building, it changed the appearance of the building's materials which leads to inconsistency between the appearance of building in UI and main scene. Later, I was told by Joe that we can adjust the position of the building to be located in front of the camera. Finally, the buildings are able to scale with the same size in the main scene and it can now be placed in the UI perfectly.
+
+## Rotation 3D buildings
+The feature is that users are able to swipe the buildings and make the buildings rotate to see the details. My first approach was to let the user swipe the building in anywhere in the app, it worked perfectly. After that, I created one rect which is an rectangle area to decide whether the touch is in the rectangle area. However, it did not work on Joe phone when he was trying to swipe in the app. Users were only able to swipe outside of the rectangle box. I tried to adjust the x and y position of the rectangle box, but it still did not work. We then decided to change the feature, the user are not able to swipe anymore. Instead, the buildings will now rotate perpetually. 
