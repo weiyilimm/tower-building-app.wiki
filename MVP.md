@@ -7,7 +7,7 @@
 
  - [x] Fluid Movement
  - [x] Ability to easily navigate the world
-   - Rotation, Movement, Zoom in and out
+   - [ ] Rotation, Movement, Zoom in and out
  - [x] Easy to navigate menus
 
  - [ ] Be able to view other peoples worlds
