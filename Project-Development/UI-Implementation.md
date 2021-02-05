@@ -1,4 +1,7 @@
 # UI Implementation
+
+[[_TOC_]]
+
 The whole user interface implementation was based on the wireframes. It has 7 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP and BuildingList. It has 9 building scenes for each individual building. This app consists of 16 scenes in total. It was built with an aspect ratio of 9:16 which was the most common aspect ratio for most of the mobiles. It came with a resizable window to fit all different range size of mobiles. 
 
 ## ResizableWindow
