@@ -7,7 +7,7 @@
 
  - [x] Fluid Movement
  - [x] Ability to easily navigate the world
-   - [ ] Rotation, Movement, Zoom in and out
+   - [x] Rotation, Movement, Zoom in and out
  - [x] Easy to navigate menus
 
  - [ ] Be able to view other peoples worlds
@@ -15,7 +15,7 @@
  - [ ] Authentication
  - [ ] Stored world data
  - [ ] Ability to read and write from an on server database
- - [ ] A study timer to gain XP
+ - [x] A study timer to gain XP
 
 ## Should have
  - [x] Different materials with different textures
