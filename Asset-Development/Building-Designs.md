@@ -9,10 +9,10 @@ Total: 26
 ![22 Building Models - 26/01/2021](uploads/3b50c14548c7fa2d2906e71572a57f47/0000-1149.mp4)
 
 ### Maths and Physics
-- [x] 100 Observatory
-- [x] 101 Building made up of basic shapes
-- [x] 102 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
-- [x] 103 Space shuttle launch tower
+- [x] 00 Observatory
+- [x] 01 Building made up of basic shapes
+- [x] 02 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
+- [x] 03 Space shuttle launch tower
 
 ### Computer Science
 - [ ] 110 ?
