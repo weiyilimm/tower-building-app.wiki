@@ -15,8 +15,8 @@ Total: 26
 - [x] 103 Space shuttle launch tower
 
 ### Computer Science
-- [ ] 1?
-- [x] 110 Sci-fi Building
+- [ ] 110 ?
+- [x] 111 Sci-fi Building
 - [x] 112 PC tower
 
 ### Biology and Chemistry
