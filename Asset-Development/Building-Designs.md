@@ -9,46 +9,46 @@ Total: 26
 ![22 Building Models - 26/01/2021](uploads/3b50c14548c7fa2d2906e71572a57f47/0000-1149.mp4)
 
 ### Maths and Physics
-- [x] 00 Observatory
-- [x] 01 Building made up of basic shapes
-- [x] 02 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
-- [x] 03 Space shuttle launch tower
+- [x] 40 Observatory
+- [x] 41 Building made up of basic shapes
+- [x] 42 Black box with floating black boxes of different sizes phased inside and round it (glitchy cube thing) 
+- [x] 43 Space shuttle launch tower
 
 ### Computer Science
-- [ ] 110 ?
-- [x] 111 Sci-fi Building
-- [x] 112 PC tower
+- [ ] 50 ?
+- [x] 51 Sci-fi Building
+- [x] 52 PC tower
 
 ### Biology and Chemistry
-- [x] 120 Helix Building 1  
-- [x] 121 DNA Shaped building 2
-- [x] 122 Microscope shaped building
+- [x] 60 Helix Building 1  
+- [x] 61 DNA Shaped building 2
+- [x] 62 Microscope shaped building
 
 ### Geography and History
-- [x] 130 Greek Parthenon  
-- [x] 131 Greek Parthenon Destroyed
-- [x] 132 Globe   
-- [x] 133 Japanese Temple
+- [x] 70 Greek Parthenon  
+- [x] 71 Greek Parthenon Destroyed
+- [x] 72 Globe   
+- [x] 73 Japanese Temple
 
 ### Languages
-- [x] 140 Eiffel Tower 
-- [x] 141 Leaning Tower of Pisa 
-- [x] 142 Japanese Pagoda  
+- [x] 80 Eiffel Tower 
+- [x] 81 Leaning Tower of Pisa 
+- [x] 82 Japanese Pagoda  
 
 ### Engineering
-- [x] 150 crane
-- [x] 151 Burj Khalifa
-- [x] 152 Steampunk Cog Big Ben
+- [x] 90 crane
+- [x] 91 Burj Khalifa
+- [x] 92 Steampunk Cog Big Ben
 
 ### Law and Politics
-- [x] 160 Court House
-- [x] 161 MI6
-- [x] 162 Chess Set
+- [x] 100 Court House
+- [x] 101 MI6
+- [x] 102 Chess Set
 
 ### Art
-- [ ] 170 Gimpo Art Hall ~
-- [x] 171 Louvre
-- [ ] 172 MC Escher Stairs Building
+- [ ] 110 Gimpo Art Hall ~
+- [x] 111 Louvre
+- [ ] 112 MC Escher Stairs Building
 
 ### Main Building
  - Tower 1 000 -> 003
