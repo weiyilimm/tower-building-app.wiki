@@ -85,7 +85,7 @@ Each individual material has a primary colour and a secondary colour. User can s
 It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
 
 # Scoring System
-
+The XP is based on how much time the user has studied from the timer. 
 
 # Problems Experienced during development
 ## 3D buildings in UI
