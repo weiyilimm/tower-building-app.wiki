@@ -7,9 +7,9 @@ The whole user interface implementation was based on the wireframes. It has 7 co
 ## ResizableWindow
 It is quite challenging to scale the game for all different screen size of phones.
 Added `Canvas Scaler` component in canvas, with a `UI scale mode` of `Scale With  Screen Size` for all scenes. 
-First, we need to deal with the height screen and then the width. It was set to Iphone XR screen size `828x1792 pixel` size as reference, because it has the skinniest screen width. The screen match was set to height, so it scales based on the height of the screen. We then make sure every game object fits perfectly in the canvas. Height is no longer a problem as the UI scales with the height. For width, as we choose a skinniest phone then we can expand the width for other larger width phone e.g. Ipad. Therefore, `stretch anchor preset` is used for every gameobject in the hierarchy in order to achieve this. It has been tested on most screen sizes e.g. Iphone4, Ipad, Iphone12 promax, Samsung galaxy note20 etc, and it is working perfectly. \
+First, we need to deal with the height screen and then the width. It was set to Iphone XR screen size `828x1792 pixel` size as reference, because it has the skinniest screen width. The screen match was set to height, so it scales based on the height of the screen. We then make sure every game object fits perfectly in the canvas. Height is no longer a problem as the UI scales with the height. For width, as we choose a skinniest phone then we can expand the width for other larger width phone e.g. Ipad. Therefore, `stretch anchor preset` is used for every gameobject in the hierarchy in order to achieve this. It has been tested on most screen sizes e.g. Iphone4, Ipad, Iphone12 promax, Samsung galaxy note20 etc, and it is working perfectly. 
 
-The game is built for portrait only and not landscape. The Portrait Orientation Lock button
+The game is built for portrait only and not landscape. The portrait orientation lock feature is not needed to implement, however it can be locked in `Edit -> Project Settings -> Player -> Resolution and presentation -> Default Orientation -> Portrait` when deploying into mobile. It can also be locked as portrait only in XCode when uploading in the apple App Store.
 
 ## Text Mesh Pro text
 
