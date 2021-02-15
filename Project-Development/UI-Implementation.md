@@ -2,11 +2,14 @@
 
 [[_TOC_]]
 
-The whole user interface implementation was based on the wireframes. It has 7 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP and BuildingList. It has 9 building scenes for each individual building. This app consists of 16 scenes in total. It was built with an aspect ratio of 9:16 which was the most common aspect ratio for most of the mobiles. It came with a resizable window to fit all different range size of mobiles. 
+The whole user interface implementation was based on the wireframes. It has 7 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP and BuildingList. It has 9 building scenes for each individual building. This app consists of 16 scenes in total. 
 
 ## ResizableWindow
+It is quite challenging to scale the game for all different screen size of phones.
+Added `Canvas Scaler` component in canvas, with a `UI scale mode` of `Scale With  Screen Size` for all scenes. 
+First, we need to deal with the height screen and then the width. It was set to Iphone XR screen size `828x1792 pixel` size as reference, because it has the skinniest screen width. The screen match was set to height, so it scales based on the height of the screen. We then make sure every game object fits perfectly in the canvas. Height is no longer a problem as the UI scales with the height. For width, as we choose a skinniest phone then we can expand the width for other larger width phone e.g. Ipad. Therefore, `stretch anchor preset` is used for every gameobject in the hierarchy in order to achieve this. It has been tested on most screen sizes e.g. Iphone4, Ipad, Iphone12 promax, Samsung galaxy note20 etc, and it is working perfectly. \
 
-Added `Canvas Scaler` component in canvas, with a `UI scale mode` of `Scale With  Screen Size` for all scenes.
+The game is built for portrait only and not landscape. The Portrait Orientation Lock button
 
 ## Text Mesh Pro text
 
@@ -28,6 +31,10 @@ The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was 
 Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch.cs` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
 Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
+
+A pop up game object is created to indicate the user how much XP they have earned and a random motivational quotes. It is currently unticked in the inspector and it will be ticked when the stop button is clicked. 
+
+The main purpose of the motivational quotes is to motivate user when they finish study. It uses an array to store the quotes and select one randomly from the array to show the user. 
 
 A `Drop Down` component was created for calculating time for specific subject to gain specific building XP. Subjects can be added in `Canvas/Dropdown`, font size can be changed in `Canvas/Dropdown/Label`, the drop down view size can be adjusted in `Canvas/Dropdown/Template`, each row width can be adjusted in `Canvas/Dropdown/Content` and `Canvas/Dropdown/Content/Item`
 
@@ -53,6 +60,9 @@ Building list was created to store all building scenes. The scene is using the T
 
 ## 9 Building Scenes (Arts, BioChe, ComSci, Eng, Geo, Lan, LawPol, Main, PhyMath)
 All the scenes were implemented in the same way to achieve consistency. 
+
+#### Canvas 
+In order to make the 3d building appear in the screen together with UI. Canvas render mode is set to `Screen Space - Camera` 
 
 ##### Back button 
 `Canvas/BackButton`\
