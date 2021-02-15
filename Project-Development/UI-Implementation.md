@@ -85,7 +85,7 @@ Each individual material has a primary colour and a secondary colour. User can s
 It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
 
 # Scoring System
-The XP is based on how much time the user has studied from the timer. 
+The XP is based on how much time the user has studied from the timer. The Scoring.cs is the main script for scoring system. Initially, the XP for every building are 0. The building XP is earned based on which subject that has been selected in the dropdown. One XP per second for individual building but 10% extra will be added into every building. Main building XP can only be earned from studying other subjects. We planned to use one XP per minute, but we changed to one XP per second as user will get more satisfied by seeing larger number. Adding 10% for every other building is to make sure user can change all buildings even though they are not taking the specific subjects i.e. Computer science student do not take biology but can earn biology building XP by studying computer science subject. 
 
 # Problems Experienced during development
 ## 3D buildings in UI
