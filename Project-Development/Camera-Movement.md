@@ -4,6 +4,9 @@
 
 Initially the camera movement was programmed to respond to mouse inputs. This was done due to not knowing how to connect a mobile device to use as an input in Unity at first. The idea was to try and program the core camera movements using inputs on a computer that were as similar to the planned phone inputs as possible, so it would be easy to transfer the code over to a program designed for mobile use later.
 
+#### Unity Scene Setup
+There are two main objects in the Scene that Matter for Camera movement. The "Main Camera", and an invisible object (in this project we used a sphere object). We call the invisible sphere object "Camera Object" in this scene. These two objects are grouped as one entity, with the Camera Object as the parent. We can think of this entity as the camera, with the Camera Object being in charge of the camera's position in the scene, and the Main Camera being in charge of its rotation (allowing it to stay in the same position but look around). The Main Camera has a script that attaches it's position to the center of the Camera Object. Any Script with the goal of changing the camera's position will only move the Camera Object (does not mess with Main Camera), and any Script with the goal of rotating the camera, only changes Main Camera's Euler Angles (does not mess with Camera Object). This allows me to cleanly control all aspects of movement synchronously, without angle/position changes interfering with each other.
+
 #### Panning Inputs
 On the phone the plan was to have a single finger swiping around the screen work for panning the camera across the map. On a computer a similar input would be holding the left mouse click down and dragging it across the screen. The three important stages of input to consider are...
 1. Detection of initial left mouse click
@@ -23,7 +26,9 @@ On the phone the plan was to have a single finger swiping around the screen work
 
 
 #### Zoom Inputs
+I programmed a zoom function for the project using
 
+#### Rotation Inputs
 
 
 ## Modifying The Program For Mobile
