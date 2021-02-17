@@ -11,13 +11,16 @@ On the phone the plan was to have a single finger swiping around the screen work
    * We store the initial location of the click on the screen as the starting point/mouse's current position.
    * All locations (mouse positions) on the screen are stored in a Vector3 format (x,y,z). The mouse is positioned on a 2D plane, so the mouse position is stored in x and y, while z remains empty. The reasoning for storing 2D co-ords in a 3D vector was because I thought it would be easier to directly map the mouse inputs to the camera's 3D space if they were already stored in a 3D format.
 2. Detection of the left mouse button being held Down
-   * The location of where the mouse button is while being held down is stored as the current input location.
-   * This location is updated each game loop
    * In order to determine mouse movement, we need the mouses previous location, and its current location. Movement on a 2D plane is calculated with the formula...
       * `Movement = previous location - current location`
+   * The location of where the mouse button is while being held down is stored as the current input location.
+   * This location is updated each game loop
    * Each game loop we take the current position from the previous game loop, and store it as the previous position. Then we store the current position for this game loop as the current position. These values are plugged into the movement formula to get the movement of the mouse. 
    * The mouse input is moving across a 2D plane (x,y).  In panning we only need to move the camera across the x and z axis (2D, even though the camera is in 3D space). This makes any 2D mouse movement easy to map to the camera movement. The calculated mouse movement (x,y), just changes the x and z co-ordinates of the camera by that amount (multiplied by a move-speed constant, due to movement across a screen not being that large in map space)
 3. Detection of the left mouse button being un-clicked/let go of
+   * This is important to allow me to patch up some not so optimal code. It's probably possible to program camera movement without needing to check when the user has stopped clicking.
+   * Due to the way I programmed the code, it is necessary to reset the variable holding the current location to a null value after letting go of the mouse. If I don't, the program won't register the initial click position properly next time there is an input, and will use the last recorded current location as the starting point. This can cause the camera to jump large distances, as when the game loop updates the current position, the old position from the previous input may be a large distance away from the current input, making the program think there's been a large movement.
+   * essentially, I use detection of the button being un-clicked as a way to cleanly finish the panning script. From click detection to un-click is one user 'movement'. The variables used to store movement are all reset to default values after each 'movement', turning many different inputs into one function.
 
 
 #### Zoom Inputs
