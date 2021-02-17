@@ -26,10 +26,16 @@ On the phone the plan was to have a single finger swiping around the screen work
 
 
 #### Zoom Inputs
-I programmed a zoom function for the project using
+Programming Zooming functionality was done using Inputs detected from the right mouse being clicked (initial click detection, click hold, un-click). The plan for the phone is to detect when two fingers are on the screen, if they are moving towards each other (pinching) the camera zooms out, if they are moving away from each other, the camera zooms in. However, it isn't possible to have two mouse inputs on the screen at one time, so I used right click mouse inputs as a way to practice moving the camera along the y axis. 
+
+- The zoom works much the same as the panning inputs wise, however we don't even store the mouse's 2D movement, just its movement across the y axis. Mouse movement in the y axis changes the camera's y axis movement. 
+
+- I also programmed the camera so that it would stay between certain y bounds (wont go lower than y = 5, wont go higher than y = 25 for example). I made a function to do this which I kept as it works fine for keeping the camera within y bounds. However, I found a cleaner solution much later on near the end of the project when looking for solutions to keep the camera within appropriate x and z bounds.
+
+- The camera is normally rotated at a 45 degree angle downwards (pitch), so it can look down on the buildings. I programmed the camera so its pitch angle is related to its current height (y position), the lower down the camera is, the smaller the angle. This is so that when the camera is next to buildings at a lower height it is looking straight at the building instead of down, and when it is higher up, it looks down to see the buildings (45 degrees).
 
 #### Rotation Inputs
-
+To implement basic rotation, I used keyboard inputs. This was just for basic testing about how rotation worked. Yaw Rotation uses the arrow keys as input (left and right). It rotates the camera around the z axis. However, we realised we want the camera to rotate in a circle around a center focus point, changing its position and yaw simultaneously, which this rotation script can't do. This makes it pointless to try to implement the current rotation script in the new script which uses phone inputs.
 
 ## Modifying The Program For Mobile
  - tracking fingers, pinch zoom etc
