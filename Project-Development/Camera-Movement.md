@@ -1,7 +1,6 @@
 # Camera Movement
 
 ## Original Mouse-input Implementation
- - initial panning (and zoom? cant remember if this was in original program)
 
 Initially the camera movement was programmed to respond to mouse inputs. This was done due to not knowing how to connect a mobile device to use as an input in Unity at first. The idea was to try and program the core camera movements using inputs on a computer that were as similar to the planned phone inputs as possible, so it would be easy to transfer the code over to a program designed for mobile use later.
 
