@@ -1,5 +1,7 @@
 # Camera Movement
 
+[[_TOC_]]
+
 ## Original Mouse-input Implementation
 
 Initially the camera movement was programmed to respond to mouse inputs. This was done due to not knowing how to connect a mobile device to use as an input in Unity at first. The idea was to try and program the core camera movements using inputs on a computer that were as similar to the planned phone inputs as possible, so it would be easy to transfer the code over to a program designed for mobile use later.
@@ -42,7 +44,8 @@ To implement basic rotation, I used keyboard inputs. This was just for basic tes
 
 ## Adding Rotation
  - mouse input implementation
- - rotate different ammounts depending on zoom
+ - rotate different amounts depending on zoom
+ - changing to ray cast
 
 ## Implementing Rotation For Mobile
  - requires UI button to switch between
