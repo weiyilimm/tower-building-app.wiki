@@ -15,7 +15,7 @@ Total: 26
 - [x] 43 Space shuttle launch tower
 
 ### Computer Science
-- [ ] 50 ?
+- [x] 50 404
 - [x] 51 Sci-fi Building
 - [x] 52 PC tower
 
@@ -48,7 +48,7 @@ Total: 26
 ### Art
 - [ ] 110 Gimpo Art Hall ~
 - [x] 111 Louvre
-- [ ] 112 MC Escher Stairs Building
+- [x] 112 Easel 
 
 ### Main Building
  - Tower 1 000 -> 003
