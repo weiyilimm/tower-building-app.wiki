@@ -1,10 +1,7 @@
 # Building designs
 
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
-Completed Models: 25  
-In Progress: 1  
-Remaining: 1  
-Total: 26  
+Completed Models: 26/26
 
 ![22 Building Models - 26/01/2021](uploads/3b50c14548c7fa2d2906e71572a57f47/0000-1149.mp4)
 
@@ -46,9 +43,9 @@ Total: 26
 - [x] 102 Chess Set
 
 ### Art
-- [ ] 110 Gimpo Art Hall ~
-- [x] 111 Louvre
-- [x] 112 Easel 
+- [x] 110 Louvre
+- [x] 111 Easel
+- [x] 112 winged man
 
 ### Main Building
  - Tower 1 000 -> 003
