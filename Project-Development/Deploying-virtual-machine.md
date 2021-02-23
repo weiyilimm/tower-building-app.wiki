@@ -27,6 +27,13 @@ To allow us to ssh into Virtual Machine
 <li>Once finish, it can be seen in `Compute -> Instances` </li>
 </ol>
 
+### Accessing OpenStack Virtual Machine from school server
+<ol>
+<li>scp cs17key.pem GUID@ssh1.dcs.gla.ac.uk:/users/level3/GUID</li>
+<li>ssh GUID@ssh1.dcs.gla.ac.uk</li>
+<li>ssh -i cs17key.pem ubuntu@130.209.251.23</li>
+</ol>
+
 ## Installing GitLab Runner In Virtual Machine (Ubuntu)
 ### Download Package
 <ol>
