@@ -29,10 +29,8 @@ To allow us to ssh into Virtual Machine
 
 ### Accessing OpenStack Virtual Machine from school server
 <ol>
-[cs17key.pem](uploads/f36983014beed7934c3d6faed65ed7a1/cs17key.pem)
-<li>scp cs17key.pem GUID@ssh1.dcs.gla.ac.uk:/users/level3/GUID</li>
-<li>ssh GUID@ssh1.dcs.gla.ac.uk</li>
-<li>ssh -i cs17key.pem ubuntu@130.209.251.23</li>
+<li>Download this file [cs17key.pem](uploads/f36983014beed7934c3d6faed65ed7a1/cs17key.pem)</li>
+<li>Ssh into virtual machine by pasting `ssh -i cs17key.pem ubuntu@130.209.251.23`</li>
 </ol>
 
 ## Installing GitLab Runner In Virtual Machine (Ubuntu)
