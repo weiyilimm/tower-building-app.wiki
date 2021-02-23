@@ -42,6 +42,17 @@ To implement basic rotation, I used keyboard inputs. This was just for basic tes
 ## Modifying The Program For Mobile
  - tracking fingers, pinch zoom etc
 
+#### Panning Inputs
+When transferring the code to the phone, implementing panning was the easiest as it was the most similar. There is a button in the app which decides which mode we are in. Once the program knows we're in pan mode, the code for panning is essentially the same as using mouse inputs, except for instead of detecting mouse click stages, it detects touch stages...
+1. Detection of initial touch
+   * The phone can detect more than one touch at a time, so when we only detect one touch, we use this for panning, the same as when we detected the initial click with computer inputs.
+   * The code after detecting the first touch is the same as for detection of initial click
+2. Detection of the touch moving (instead of left mouse button being held Down)
+   * The phone keeps track of where each touch is while its moving (aka being held down)
+   * The code after detecting the touch is moving is the same as for when the left mouse button was being held down
+3. Detection of the touch being lifted off the screen (instead of left mouse button being un-clicked)
+   * The phone can tell when the touch isn't on the screen anymore, and wraps up the code the same as it did with the mouse input being un-clicked
+
 ## Adding Rotation
  - mouse input implementation
  - rotate different amounts depending on zoom
