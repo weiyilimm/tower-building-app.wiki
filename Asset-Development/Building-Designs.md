@@ -3,7 +3,7 @@
 Some buildings contain multiple similar subjects. These buildings will have models that can represent both subjects  
 Completed Models: 26/26
 
-![22 Building Models - 26/01/2021](uploads/3d45a79ea892da2bcc5de922a78cc07f/0001-1350.mp4)
+![26 Building Models](uploads/3d45a79ea892da2bcc5de922a78cc07f/0001-1350.mp4)
 
 ### Maths and Physics
 - [x] 40 Observatory
