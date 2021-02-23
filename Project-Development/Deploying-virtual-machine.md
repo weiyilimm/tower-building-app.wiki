@@ -30,7 +30,7 @@ To allow us to ssh into Virtual Machine
 ## Installing GitLab Runner In Virtual Machine (Ubuntu)
 ### Download Package
 <ol>
-<li>SSH into Virtual Machine</li>
+<li>SSH into Virtual Machine by pasting `ssh -i cs17key.pem ubuntu@130.209.251.23`</li>
 <li>Download package by pasting `curl -LJO "https://gitlab-runner-downloads.s3.amazonaws.com/latest/deb/gitlab-runner_<arch>.deb"`</li>
 <li>Install the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
 <li>Update the package by pasting `dpkg -i gitlab-runner_<arch>.deb`</li>
