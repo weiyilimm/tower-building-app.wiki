@@ -6,7 +6,7 @@
  - all testing - will be priority for next sprint, and sprint5 label will be added
 
 ## Planning Poker
- - write tests - time - Joe & Reuben
- - user authentication - time - Vedant
- - search bar - time - Wei
- - reading in world from database - time - Cameron
+ - write tests - 6-8 hrs - Joe & Reuben
+ - user authentication - 8-10 hrs - Vedant
+ - search bar - 8-10 hrs - Wei
+ - reading in world from database - 3hrs - Cameron
