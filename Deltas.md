@@ -83,3 +83,29 @@
  - Created v1 customisation menu
  - Structured Code to match backend
 
+## Customer Day 5
+#### Joe - 10
+ - Buildings
+ - Materials/UI elements
+ - Start up video (again)
+
+#### Wei - 14
+ - Deploy on Heroku
+ - Redid/created every customisation menu
+ - Show leader board data
+ - Scoring system
+ - Internet detection
+ - Implemented scaling system
+
+#### Reuben - 10
+ - ray casting rotation
+
+#### Vedant - 13
+ - Implemented API's
+ - created friends table
+ - wrote demo test
+ - directing peer programming
+
+#### Cameron - 13
+ - Customisation for main building
+ - Unity side API
