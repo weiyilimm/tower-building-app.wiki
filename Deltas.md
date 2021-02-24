@@ -1,4 +1,7 @@
 # Deltas
+
+[[_TOC_]]
+
 ## Customer Day 1
 #### Joe - 12
  - Set up Gitlab repository
