@@ -27,6 +27,11 @@ The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was 
 
 `Bottom Center` constraint was used to make sure it always stick to the bottom no matter what screen size the phone is.
 
+## Menu Scene
+`InternetFailure.cs` is used to detect the user has loaded with internet when they press the start icons. The script is using UnityWebRequest to get request from www.google.com, it will return errors when user is not connected with internet and hence return a popup to indicate internet failure. The will only get request from www.google.com and test internet connection when user press start button or the internet failure pop up. 
+
+The main scene is a heavy scene and it will take sometime to load. So a loading bar is created, a loading bar is using a slide and the slide value will change based on the load progress. It's using `LoadSceneAsync.progress` to get the progress value. The progress value is from 0 to 0.9 from loading a scene. Activating the scene is from 0.9 to 1. Hence, unity can only get the value from 0 to 0.9, so `Mathf.Clamp01` is used to change the progress value from 0.9 to 1 i.e. to express it as a fraction of 1. It's better to inform user what the app is doing by implementing a loading bar.
+
 ## Stop Watch Scene
 Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch.cs` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
 
