@@ -72,12 +72,12 @@ Player Mode Tests can be run in a player or the editor and test code at runtime.
 
 ### User Tests
  - GET - get all users
-   - OK
-   - NO_CONTENT
-   - INTERNAL_SERVER_ERROR
+   - OK - given a list of users, return all users with HTTP response OK
+   - NO_CONTENT - given an empty list of users, return HTTP response NO_CONTENT
+   - INTERNAL_SERVER_ERROR - If null is passed to the sever return HTTP response INTERNAL_SERVER_ERROR
  - GET - get user
-   - OK
-   - NOT_FOUND
+   - OK - Given a UUID of a user, return that user
+   - NOT_FOUND - Given another, unassigned, UUID, return HTTP response NOT_FOUND
  - POST - create user
    - CREATED
    - INTERNAL_SERVER_ERROR
