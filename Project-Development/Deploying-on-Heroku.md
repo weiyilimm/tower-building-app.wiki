@@ -40,6 +40,8 @@ We choose Heroku as the server because it provides free server for our testing p
 ![image](uploads/4dcc998f1cfd80b94eb90ca7a60f77e5/image.png)
 1. Viola, the GitLab Runner will help you to deploy on Heroku for every push you made!
 
+## How much does Heroku cost?
+- Heroku is good for start-up and mid-size enterprise, it is straightforward easy to use. However, the downside is it is expensive compared to AWS. AWS is a more cheaper option but more complicated to use, it is often used by large enterprise. Here is the pdf which I have researched and send to customer for their future reference. [Heroku_Pricing.pdf](uploads/37a00ac3dc6111fdd804db5d1448f266/Heroku_Pricing.pdf)
 
 # Problems experienced during development
 As this is our first time using a server, we do not have much understanding about the server. Joe was the first who try to deploy to Heroku, he was experiencing some problems during deployment. The image show the build failure when we trying to deploy. I tried to rerun Maven with -e and -X command to see the full error and see what is happening. However, it points to other error which is vague and still not able to build successfully. After lot of googling, we find out that Heroku is not detecting which Java JDK version we using. We have to specify it, we then upload a `system.properties` file to indicate the JDK version that we using. Finally, we successfully deployed Springboot to Heroku.
