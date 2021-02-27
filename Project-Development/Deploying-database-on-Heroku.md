@@ -28,6 +28,15 @@ We choose Heroku as the server because it provides free server for our testing p
 1. It will show whether the build is success or not
 1. Viola, you can get the APIs request from the server
 
+## How to use Gitlab Runner to help us automatically deploy to Heroku when a push is made?
+- We need to register a GitLab runner which run on a docker container in virtual machine.
+1. Go to Heroku Postgres to view the credentials and add it into GitLab `Settings->CI/CD->Variables`
+1. Register a Gitlab runner as described in the deploying virtual machine wiki
+1. Install docker on our virtual machine, ubuntu by following the steps https://docs.docker.com/engine/install/ubuntu/
+1. Update the `.gitlab-ci.yml` file as the image shown below
+![image](uploads/4dcc998f1cfd80b94eb90ca7a60f77e5/image.png)
+
+
 # Problems experienced during development
 As this is our first time using a server, we do not have much understanding about the server. Joe was the first who try to deploy to Heroku, he was experiencing some problems during deployment. The image show the build failure when we trying to deploy. I tried to rerun Maven with -e and -X command to see the full error and see what is happening. However, it points to other error which is vague and still not able to build successfully. After lot of googling, we find out that Heroku is not detecting which Java JDK version we using. We have to specify it, we then upload a `system.properties` file to indicate the JDK version that we using. Finally, we successfully deployed Springboot to Heroku.
 ![image](uploads/b9f4d98de20db44c429df4241bacd770/image.png)
