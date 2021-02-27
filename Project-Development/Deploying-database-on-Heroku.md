@@ -9,7 +9,7 @@ We choose Heroku as the server because it provides free server for our testing p
 1. After we add the Heroku Postgres,connect our springboot to the Heroku Postgre database instead of local host
 1. Go to Heroku Postgres-> Settings-> View credentials, to get the credentials for Springboot
 1. Copy the credentials to `src->main->resources->application.properties` and change the url, username, password
-- Url = jdbc:postgresql://<hostname in Heroku>:<port in Heroku>/<database in Heroku>
-- Username = User in Heroku Postgre
-- Passsword = password in Heroku Postgre
+Url = jdbc:postgresql://<hostname in Heroku>:<port in Heroku>/<database in Heroku>
+Username = User in Heroku Postgre
+Passsword = password in Heroku Postgre
 1. Run it to see it builds successfully 
