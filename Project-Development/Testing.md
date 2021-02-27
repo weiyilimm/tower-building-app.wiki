@@ -68,9 +68,59 @@ Player Mode Tests can be run in a player or the editor and test code at runtime.
 ## Running the test
 
 ## Overview of Tests Included
-Requesting data returns correct data
- - building models and materials
- - friends list
- - leader board
+*Testing all methods in the controller*
 
-Modifiying data writes the correct data
+### User Tests
+ - GET - get all users
+   - OK
+   - NO_CONTENT
+   - INTERNAL_SERVER_ERROR
+ - GET - get user
+   - OK
+   - NOT_FOUND
+ - POST - create user
+   - CREATED
+   - INTERNAL_SERVER_ERROR
+ - PUT - update user
+   - OK
+   - NOT_FOUND
+ - DELETE - delete user
+   - ACCEPTED
+   - INTERNAL_SERVER_ERROR
+ - GET - get user buildings
+   - OK
+   - NO_CONTENT
+ - POST - update user buildings
+   - FORBIDDEN
+   - OK
+   - CREATED
+   - INTERNAL_SERVER_ERROR
+
+### Models tests
+ - GET - get all models
+   - OK
+   - NO_CONTENT
+   - INTERNAL_SERVER_ERROR
+ - GET - get model
+   - OK
+   - NOT_FOUND
+ - POST - create model
+   - OK
+   - INTERNAL_SERVER_ERROR
+ - PUT - update user
+   - OK
+   - NOT_FOUND
+ - DELETE - delete user
+   - ACCEPTED
+   - NOT_FOUND
+
+### Friends
+ - GET - get friends
+   - OK
+   - NOT_FOUND
+ - POST - make friends
+   - OK
+   - NO_CONTENT
+ - DELETE - delete friends
+   - OK
+   - NO_CONTENT
