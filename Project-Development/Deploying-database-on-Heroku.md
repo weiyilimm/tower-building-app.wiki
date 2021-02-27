@@ -35,6 +35,7 @@ We choose Heroku as the server because it provides free server for our testing p
 1. Install docker on our virtual machine, ubuntu by following the steps https://docs.docker.com/engine/install/ubuntu/
 1. Update the `.gitlab-ci.yml` file as the image shown below
 ![image](uploads/4dcc998f1cfd80b94eb90ca7a60f77e5/image.png)
+1. Viola, the GitLab Runner will help you to deploy on Heroku for every push you made!
 
 
 # Problems experienced during development
