@@ -1,3 +1,6 @@
+
+[[_TOC_]]
+
 # Deploying database on Heroku
 
 We choose Heroku as the server because it provides free server for our testing purposes. Two things are needed in order to make the app works. First, a server which is a website for getting our APIs request from Unity to Database. Second, a PostgreSQL database which store all the database. Heroku has a PostgreSQL adds on which can connect to the server. 
