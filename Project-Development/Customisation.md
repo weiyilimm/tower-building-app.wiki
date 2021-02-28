@@ -19,4 +19,6 @@ Swapping models is done by looping through the list of models for each subject a
 
 ## Main Buildings
 ##### Multi-Tower Buildings
+The largest challenge of the Main Building was the fact that it basically consisted of 4 Subject Towers in a single point. To correct this modified versions of the load_customisation scripts and model_switch scripts were created which were attached to a parent object that contained the models for each of the main building towers. This parent object is iterated over thereby accessing each of the towers and applying the customisation choices to them.
 ##### Adding Height
+Another challenge of the main building was the fact that it contains a feature that the other buildings do not - it can change its height. To do this a new attribute was added to the building class  When the user has selected a height and the main scene is being loaded the towers are all reset to a known starting height and scale so that the change in height is done in a controlled way. Then the height value selected by the user is scaled to better fit the mainscene and applied to each tower. Then because of the way Unity does changes in scale the positions of the tower and roof have to be moved so that they match the position of the unmoving base part of the model
