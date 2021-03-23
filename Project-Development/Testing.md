@@ -5,7 +5,7 @@
 ## About The Tests
 A test directory contains unit tests for the application. These tests can be run from the configuration in intellij, or can be run using `mvn test` in command line.
 
-## Format
+### Format
 Roy Osherove's naming strategy:  
 `MethodName_StateUnderTest_ExpectedBehavior`
 
