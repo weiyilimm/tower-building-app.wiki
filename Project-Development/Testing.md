@@ -70,57 +70,7 @@ Player Mode Tests can be run in a player or the editor and test code at runtime.
 ## Overview of Tests Included
 *Testing all methods in the controller*
 
-### User Tests
- - GET - get all users
-   - OK - given a list of users, return all users with HTTP response OK
-   - NO_CONTENT - given an empty list of users, return HTTP response NO_CONTENT
-   - INTERNAL_SERVER_ERROR - If null is passed to the sever return HTTP response INTERNAL_SERVER_ERROR
- - GET - get user
-   - OK - Given a UUID of a user, return that user
-   - NOT_FOUND - Given another, unassigned, UUID, return HTTP response NOT_FOUND
- - POST - create user
-   - CREATED
-   - INTERNAL_SERVER_ERROR
- - PUT - update user
-   - OK
-   - NOT_FOUND
- - DELETE - delete user
-   - ACCEPTED
-   - INTERNAL_SERVER_ERROR
- - GET - get user buildings
-   - OK
-   - NO_CONTENT
- - POST - update user buildings
-   - FORBIDDEN
-   - OK
-   - CREATED
-   - INTERNAL_SERVER_ERROR
-
-### Models tests
- - GET - get all models
-   - OK
-   - NO_CONTENT
-   - INTERNAL_SERVER_ERROR
- - GET - get model
-   - OK
-   - NOT_FOUND
- - POST - create model
-   - OK
-   - INTERNAL_SERVER_ERROR
- - PUT - update user
-   - OK
-   - NOT_FOUND
- - DELETE - delete user
-   - ACCEPTED
-   - NOT_FOUND
-
-### Friends
- - GET - get friends
-   - OK
-   - NOT_FOUND
- - POST - make friends
-   - OK
-   - NO_CONTENT
- - DELETE - delete friends
-   - OK
-   - NO_CONTENT
+# Jacoco Code Coverage
+![image](uploads/9e29659b23349c1d84a7c1bb149f3c6a/image.png)
+![image](uploads/82cc46c45a6b7e4b5c51767d765fd58e/image.png)
+![image](uploads/042aef831fdcfb01d52bcdbc1649fc39/image.png)
