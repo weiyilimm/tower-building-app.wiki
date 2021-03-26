@@ -4,11 +4,6 @@ The first version of the demo consisted of a scene with a cube object which when
 
 Iterating on this demo, the second version improved the colour changing so that instead of hard-coding RGB values into the scripts, now the buttons would be passed as objects to the function, which would then take the colour of the button from its properties and set the cube colour to match.
 
-##### Modifying custom building models
-In the third version, I had been given custom building meshes which allowed me to play about with changing individual meshes on a singular object. This worked by retrieving the array of meshes from the object, and indexing into the one you want to change (e.g mesh[0] was the walls of our custom building, which could then be changed using the colour swapping script from before)
-
-The final version which was shown at the 11th Nov customer day included the ability to swap the custom building mesh to a different building mesh. This was achieved by assigning both meshes as 'children' of an invisible 'parent' object. This allowed me to apply a script to the 'parent' which simply chose which mesh to set as active when a button was pressed.
-
 ## Production Design
 ##### Dictionaries
 There are three dictionaries; Subject_Map, Materials_Map and BuildingName_Map
@@ -29,4 +24,4 @@ Swapping models is done by looping through the list of models for each subject a
 ##### Multi-Tower Buildings
 The largest challenge of the Main Building was the fact that it basically consisted of 4 Subject Towers in a single point. To correct this modified versions of the load_customisation scripts and model_switch scripts were created which were attached to a parent object that contained the models for each of the main building towers. This parent object is iterated over thereby accessing each of the towers and applying the customisation choices to them.
 ##### Adding Height
-Another challenge of the main building was the fact that it contains a feature that the other buildings do not - it can change its height. To do this a new attribute was added to the building class  When the user has selected a height and the main scene is being loaded the towers are all reset to a known starting height and scale so that the change in height is done in a controlled way. Then the height value selected by the user is scaled to better fit the mainscene and applied to each tower. Then because of the way Unity does changes in scale the positions of the tower and roof have to be moved so that they match the position of the unmoving base part of the model
+Another challenge of the main building was the fact that it contains a feature that the other buildings do not - it can change its height. To do this a new attribute was added to the building class. When the user has selected a height and the main scene is being loaded the towers are all reset to a known starting height and scale so that the changes are done in a controlled way. Then the height value selected by the user is scaled to better fit the mainscene and applied to each tower. Then because of the way Unity does changes in scale the positions of the tower and roof have to be moved so that they match the position of the unmoving base part of the model.
