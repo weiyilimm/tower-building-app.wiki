@@ -1,5 +1,5 @@
-# Deploying virtual machine 
-The objective of deploying a virtual machine is to install a GitLab runner and run continuous integration for this Unity project.
+# Goals
+The objective of create a virtual machine is to install a GitLab runner and run continuous integration for this Unity project.
 
 ## Setting up virtual machine on OpenStack cluster 
 
