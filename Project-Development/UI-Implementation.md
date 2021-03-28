@@ -27,8 +27,10 @@ A few fancy text were downloaded and imported to the project
 
 All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put it as an image in the button, all icons `Texture Type` were changed to `Sprite (2D and UI)`.
 
-## Footer
+## Prefabs
+Prefabs were used to avoid inconsistency and save time. It is located in `Assets/Prefabs`, it has 4 prefabs; Canvas, Footer, Friend and Participant. We can change the prefabs and it can be applied to all of the scenes that use the prefab. It can also be override by adding additional game object. Footer was used across all the scenes, canvas was used in all building scene, friend was used in the FriendList scene and participant was used in the LeaderBoard scene. In short, game object can be synced and be consistent by using prefabs.
 
+## Footer
 Used for `canvas` in every scene, it was implemented for the 4 core scenes. `Horizontal Layout Group` component was used to make sure all buttons were placed in horizontal position. `Content Size Fitter` was used to make sure it fitted in the minimum size with no empty space.   
 
 The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was put in every button in the footer to achieve switching to different scenes. All scenes were dragged and put into `File -> Build Settings`, the indexes beside the scene in each row showed the number of each specific scene which can be used as `SceneManage.LoadScene(index)` in the script. 
