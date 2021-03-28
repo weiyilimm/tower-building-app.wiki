@@ -24,7 +24,6 @@ A few fancy text were downloaded and imported to the project
 - Viola the new fonts has been imported perfectly
 
 ## Icons
-
 All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put it as an image in the button, all icons `Texture Type` were changed to `Sprite (2D and UI)`.
 
 ## Prefabs
@@ -37,9 +36,16 @@ The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was 
 
 `Bottom Center` constraint was used to make sure it always stick to the bottom no matter what screen size the phone is.
 
-## Menu Scene
-`InternetFailure.cs` is used to detect the user has loaded with internet when they press the start icons. The script is using UnityWebRequest to get request from www.google.com, it will return errors when user is not connected with internet and hence return a popup to indicate internet failure. The will only get request from www.google.com and test internet connection when user press start button or the internet failure pop up. 
+## Internet Failure Detection
+The game needs internet to receive data from the server and send data to the server. It was implemented in both script; `FailureInternet.cs` and `InternetFailure.cs`. 
 
+Both script main functionality are the same but it was used in different purpose. The logic behind is using UnityWebRequest to get request from www.google.com, it will return errors when user is not connected with internet and hence return a popup to indicate internet failure. The will only get request from www.google.com and test internet connection when user press start button or the internet failure pop up. 
+
+`InternetFailure.cs` is used to detect the user has loaded with internet when they press the start icons in the Menu scene.
+
+`FailureInternet.cs` is used to detect the user internet status when they press any of the footer icons in all scenes. It trigger the detection method whenever user click the button. If they are not connected with internet, a internet failure panel will pop up to indicate user to connect to internet, it will only disappear after user is connected with internet. For FriendList and LeaderBoard scene, if user receives internal error means they are not connected with internet and a Internet Failure will pop up to indicate the user they are not connected with internet. 
+
+## Menu Scene
 The main scene is a heavy scene and it will take sometime to load. So a loading bar is created, a loading bar is using a slide and the slide value will change based on the load progress. It's using `LoadSceneAsync.progress` to get the progress value. The progress value is from 0 to 0.9 from loading a scene. Activating the scene is from 0.9 to 1. Hence, unity can only get the value from 0 to 0.9, so `Mathf.Clamp01` is used to change the progress value from 0.9 to 1 i.e. to express it as a fraction of 1. It's better to inform user what the app is doing by implementing a loading bar.
 
 ## Stop Watch Scene
