@@ -20,7 +20,7 @@
 
 ## What is build?
 - Use to run the test written in SpringBoot framework
-- All the tests are written in the `TowerBuildingSpringUnitTests.java`, for more details it can be seen in [Here](https://stgit.dcs.gla.ac.uk/tp3-2020-CS17/cs17-main/-/wikis/Project-Development/Testing)
+- All the tests are written in the `TowerBuildingSpringUnitTests.java`, for more details it can be seen in [HERE](https://stgit.dcs.gla.ac.uk/tp3-2020-CS17/cs17-main/-/wikis/Project-Development/Testing)
 - It is required to use Maven to build it before running the test
 - Docker has built-in maven feature which can be seen from [HERE](https://hub.docker.com/_/maven)
 - If one single test fails, the build will fail
