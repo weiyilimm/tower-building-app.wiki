@@ -24,13 +24,11 @@ In order to do this, we use a **technology called a hibernate** which allows us 
 ## High Level Structure
 
 
-
-# How to change data in Database?
-
-## Heroku username & password
+# Heroku username & password
 - uni.builder17@gmail.com
 - UniPSD#17Builder
 
+# How to change data in Database?
 - Download a user friendly database GUI, pgAdmin4 from https://www.pgadmin.org/download/
 - Open the pgAdmin4, click `Add New Server` from dashboard
 - Key in the credentials from [HERE](https://data.heroku.com/datastores/57f58b0a-5d27-4292-95cd-eadd01859eaa#administration)
