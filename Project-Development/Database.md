@@ -39,4 +39,5 @@ In order to do this, we use a **technology called a hibernate** which allows us 
 - `Connection->Username` = `User` in Heroku Credentials
 - `Advanced->DB restriction` = `Database` in Heroku Credentials
 - You can see the tables by double clicking the database and go to `database->schemas->tables` 
+- If want to update a specific user or building manually, go to `Tool-> Query tool`, type in the SQL query
 
