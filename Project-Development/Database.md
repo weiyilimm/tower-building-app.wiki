@@ -22,3 +22,23 @@ In order to do this, we use a **technology called a hibernate** which allows us 
 
 
 ## High Level Structure
+
+
+
+# How to change data in Database?
+
+## Heroku username & password
+- uni.builder17@gmail.com
+- UniPSD#17Builder
+
+- Download a user friendly database GUI, pgAdmin4 from https://www.pgadmin.org/download/
+- Open the pgAdmin4, click `Add New Server` from dashboard
+- Key in the credentials from [HERE](https://data.heroku.com/datastores/57f58b0a-5d27-4292-95cd-eadd01859eaa#administration)
+- `General->Name` = any name that you would like to call 
+- `Connection->Host Name/Address` = `Host` in the Heroku Credentials
+- `Connection->Port` = `Port` in the Heroku Credentials
+- `Connection->Maintenance database` = `Database` in Heroku Credentials
+- `Connection->Username` = `User` in Heroku Credentials
+- `Advanced->DB restriction` = `Database` in Heroku Credentials
+
+
