@@ -15,6 +15,14 @@ The game is built for portrait only and not landscape. The portrait orientation 
 
 Used Text Mesh Pro text instead of normal text for all words, because Text Mesh Pro has much more sharp resolution than normal text in canvas.
 
+A few fancy text were downloaded and imported to the project
+- Go to `https://fonts.google.com/` and download your favourite fonts 
+- Unzip it and drag to `Assets/Fonts`
+- Go to `Window->Text Mesh Pro -> Font Asset Creator`
+- Drag the downloaded font into `Source font file`
+- Click `generate Font Atlas` and `Save as`
+- Viola the new fonts has been imported perfectly
+
 ## Icons
 
 All PNG icons were created by Joe and were stored in `Assets/Materials`. In order to put it as an image in the button, all icons `Texture Type` were changed to `Sprite (2D and UI)`.
