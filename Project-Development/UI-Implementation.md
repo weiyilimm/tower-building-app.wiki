@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-The whole user interface implementation was based on the wireframes. It has 7 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP and BuildingList. It has 9 building scenes for each individual building. This app consists of 16 scenes in total. 
+The whole user interface implementation was based on the wireframes. It has 8 core scenes which are Menu, Main, Clock, FriendList, LeaderBoard, ProfileXP, BuildingList and OtherWorlds. It has 9 building scenes for each individual building. This app consists of 17 scenes in total. 
 
 ## ResizableWindow
 It is quite challenging to scale the game for all different screen size of phones.
@@ -41,13 +41,11 @@ The `ChangeClickImage.cs` script was created and stored in `scripts/UI`, it was 
 The main scene is a heavy scene and it will take sometime to load. So a loading bar is created, a loading bar is using a slide and the slide value will change based on the load progress. It's using `LoadSceneAsync.progress` to get the progress value. The progress value is from 0 to 0.9 from loading a scene. Activating the scene is from 0.9 to 1. Hence, unity can only get the value from 0 to 0.9, so `Mathf.Clamp01` is used to change the progress value from 0.9 to 1 i.e. to express it as a fraction of 1. It's better to inform user what the app is doing by implementing a loading bar.
 
 ## Stop Watch Scene
-Stop watch was created as a main method of gaining EXP for students. Start, stop and save button were created with `StopWatch.cs` script attached to it. 3 methods in the script, one for each button accordingly. It used a built-in function `Time.deltaTime` to simply get the seconds, simply divide it to achieve minutes and hours, convert it to string which can be shown in the screen. 
+The timer is using two main scripts; `Clock.cs` and `StopWatch.cs`.
 
-Start and stop button used a build-in function `GameObject.SetActive` for switching each other which help to improve the user experience. When start button is clicked, simply switch to stop button; when the stop button is clicked, switch to start button alternatively. 
+ `Clock.cs` uses `Time.deltaTime` to accumulate the time once the play button is clicked. A unity build in function `OnApplicationPause` was used to check whether the user has left the app and get the time when they left the app. Another `OnApplicationFocus` method was used to check if the user has came back to the app and trigger a `BackgroundTimer` method when user came back to the app. `BackgroundTimer` takes the current time when user came back to the app and substract the time where they left the app, finally add it into the `TimeCounted` variable. `Awake` method was used to make the script undestroyable so it can be run in the background while user switch to other scenes.
 
-A pop up game object is created to indicate the user how much XP they have earned and a random motivational quotes. It is currently unticked in the inspector and it will be ticked when the stop button is clicked. 
-
-The main purpose of the motivational quotes is to motivate user when they finish study. It uses an array to store the quotes and select one randomly from the array to show the user. 
+`StopWatch.cs` was responsible to show the`TimeCounted` attribute in the clock scene. It takes the `TimeCounted` attribute in the `Clock.cs` script and converted it into text and show it to the user. It also uses a static bool variable to indicate whether the start or stop button has been pressed, it was used across to the `Clock.cs`. If the start button was pressed, the methods in `Clocks.cs` will start, otherwise it will stop. 
 
 A `Drop Down` component was created for calculating time for specific subject to gain specific building XP. Subjects can be added in `Canvas/Dropdown`, font size can be changed in `Canvas/Dropdown/Label`, the drop down view size can be adjusted in `Canvas/Dropdown/Template`, each row width can be adjusted in `Canvas/Dropdown/Content` and `Canvas/Dropdown/Content/Item`
 
