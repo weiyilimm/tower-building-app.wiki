@@ -69,6 +69,9 @@ It was implemented to find a non added friend based on the username of the user.
 
 It was implemented in `FindFriend.cs` script. Initially, it takes all the user details into a list. From looping all the user and compare it's username to the input field, if there's a user exist in the list then show the relevant user otherwise show the pop up which indicates no user has been found.
 
+### Loading bar
+The dynamic loading bar was shown when user wants to visit other people world. It was the same implementation that shown in the menu scene. It was implemented in `ViewOther.cs` script. 
+
 ## Leader Board Scene
 Leader Board was created for user to see the ranking amongst all users. The scene is doing the same functionality as Friend List Scene.
 
