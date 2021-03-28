@@ -38,5 +38,5 @@ In order to do this, we use a **technology called a hibernate** which allows us 
 - `Connection->Maintenance database` = `Database` in Heroku Credentials
 - `Connection->Username` = `User` in Heroku Credentials
 - `Advanced->DB restriction` = `Database` in Heroku Credentials
-
+- You can see the tables by double clicking the database and go to `database->schemas->tables` 
 
