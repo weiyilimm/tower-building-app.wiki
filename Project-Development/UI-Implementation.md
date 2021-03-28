@@ -94,26 +94,30 @@ All the scenes were implemented in the same way to achieve consistency.
 In order to make the 3d building appear in the screen together with UI. Canvas render mode is set to `Screen Space - Camera` 
 
 ##### Back button 
-`Canvas/BackButton`\
+`Canvas/Panel/BackButton`\
 It simply returns to `BuildingList` Scene when it's being clicked. It is using `ChangeClickImage.cs` script. 
 
 #### Buildings
-`Canvas/Buildings`\
+`Canvas/Panel/BuildingModels`\
 It stores the 3D buildings. All buildings' scale are not adjusted to avoid inconsistency from Main scene building because the appearance of the materials will be affected by the scale of building, hence the Y and Z axis of position of the building wad adjusted manually. Every building is attached to `Rotation.cs` script in order to achieve rotation of the building. It simply rotate the building by increasing the Z axis of rotation of the building. The rotation speed can be adjusted in the component. It was initially implemented with swiping rotation, however it did not detect and swipe in the correct rectangle box. Therefore, we changed to automatic rotation instead of touch swiping rotation.
 
 `UnlockBuilding.cs` was also used to indicate when the user are allowed to change the building with their XP.
 
 #### Materials 
-`Canvas/Matte`
-`Canvas/Metallic`
-`Canvas/Emissive`
-`Canvas/Gradient`
-`Canvas/Fancy`\
+`Canvas/Panel/Background/Materials/Matte`
+`Canvas/Panel/Background/Materials/Metallic`
+`Canvas/Panel/Background/Materials/Emissive`
+`Canvas/Panel/Background/Materials/Gradient`
+`Canvas/Panel/Background/Materials/Fancy`\
 Each individual material has a primary colour and a secondary colour. User can scroll horizontally to find the most suitable materials. The buttons in Matte and Emissive are simply using the `Raw Image` component to adjust the color; While the buttons in Metallic, Gradient and fancy are using the PNG picture which are stored in `Materials/MaterialsImage`. In order to change the colour of the primary and secondary of the building, every buttons from materials are attached by a `ColorPicker.cs` script. Every button must drag the building into the meshRenderer of `ColorPicker.cs` script component. We can simply press ALT click to show up every component in the hierarchy, click the first button (`Canvas/Matte/PrimaryColors/ColorList/0000`) and press shift and click the last button (`Canvas/Fancy/PrimaryColors/ColorList/4091`), since we only need the buttons so press CTRL to deselect non-button component e.g. PrimaryColors, ColorList, finally we can key in the number of buildings in the scene in the component and drag the buildings from `Buildings/MeshRenderer` into the meshRenderer of `ColorPicker.cs` script component.
 
 #### Buildings Selection
-`Canvas/BuildingList/Building`\
+`Canvas/Panel/Background/BuildingList/Building`\
 It has scrolling feature as well. The buttons use the raw image component to insert picture from `Materials/Buildings`. The building can be changed in the scene by using `GameObject.SetActive` method in button component.
+
+#### XP Info Button
+`Canvas/Panel/XPinfoPanel/`\
+It shows the XP info of how much XP to get a specific material and also building. A `xpInfo.cs` script was used to trigger the pop up.
 
 ## Main Scene
 Everything looks the same as other customisation scene apart from the buildings. A square box of 4 buttons is added to indicate which building to change. Each building contains of 4 different shapes in unity scene. The set active method is used for showing the specific building which is chosen by the user and hide other buildings. In order to change materials, a `whichBuilding` method `ColorPicker.cs` is used to determine which building the user has chosen to hold the specific building's MeshRenderer and change it's material. A up and down button is implemented to let the user increase or decrease a specific building. It is using `ChangeHeight.cs`. In order to change height, we also need to get which building has chosen from the user. By each increasing height, the tower scale is increased by 25; tower position is increased by 0.125; roof position is increased by 0.25. The ratio of towerScale:roofPosition:towerPosition is 200:2:1. The maximum height variable in `ChangeHeight.cs` can be changed to change the maximum height.
