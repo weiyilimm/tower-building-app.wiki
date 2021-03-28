@@ -51,10 +51,15 @@ Add friend and Unfriend button can be change alternatively by using the `GameObj
 ### Touch Scrolling 
 A raw image object was created as background image in Canvas, and `Scroll Rect` and `Mask` component was added. `Scroll Rect` helps to achieve touch scrolling; `Mask` helps to show background size of friends but not all friends.
 
-### Search Bar 
+### Search Bar to find added friend
 `Text Mesh Pro - Input Field` was created to let user type words. A erase button was created for user to cancel the input. In order to achieve this, `SearchErase` script was created and use a simple function Erase by replacing input to empty string. 
 
 Dynamic search bar was implemented for better UI/UX. It was implemented as a `FilterUser` method in `Friend_API_v2.cs`. It loops through the Friendlist Transform which stores each individual user. A find method is used to find the NameText game object inside each user in order to compare to the input text from the search bar. Both NameText gameobject and input field text were changed to lower case before comparing. The most important part is here, a unity built-in function for string `Contains`. Based on the documentation, it was built from depth first search algorithm therefore it is relatively fast for searching. It was used to checked whether each individual user contains the input field text, if it contains show the user otherwise hide the user.
+
+### Search bar to find global friend
+It was implemented to find a non added friend based on the username of the user. It was a simplified version from the previous search bar, because it was not dynamically search. It will only show the relevant user after the user click the search button. 
+
+It was implemented in `FindFriend.cs` script. Initially, it takes all the user details into a list. From looping all the user and compare it's username to the input field, if there's a user exist in the list then show the relevant user otherwise show the pop up which indicates no user has been found.
 
 ## Leader Board Scene
 Leader Board was created for user to see the ranking amongst all users. The scene is doing the same functionality as Friend List Scene.
