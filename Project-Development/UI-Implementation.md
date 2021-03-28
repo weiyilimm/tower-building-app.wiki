@@ -45,6 +45,9 @@ Both script main functionality are the same but it was used in different purpose
 
 `FailureInternet.cs` is used to detect the user internet status when they press any of the footer icons in all scenes. It trigger the detection method whenever user click the button. If they are not connected with internet, a internet failure panel will pop up to indicate user to connect to internet, it will only disappear after user is connected with internet. For FriendList and LeaderBoard scene, if user receives internal error means they are not connected with internet and a Internet Failure will pop up to indicate the user they are not connected with internet. 
 
+## Main Scene & othersWorld scene
+Both scenes are identical to each other, apart from customisation icon only available in main scene. The profile icon username and XP was shown by using the `ProfileIcon.cs` script. 
+
 ## Menu Scene
 The main scene is a heavy scene and it will take sometime to load. So a loading bar is created, a loading bar is using a slide and the slide value will change based on the load progress. It's using `LoadSceneAsync.progress` to get the progress value. The progress value is from 0 to 0.9 from loading a scene. Activating the scene is from 0.9 to 1. Hence, unity can only get the value from 0 to 0.9, so `Mathf.Clamp01` is used to change the progress value from 0.9 to 1 i.e. to express it as a fraction of 1. It's better to inform user what the app is doing by implementing a loading bar.
 
@@ -119,7 +122,7 @@ It has scrolling feature as well. The buttons use the raw image component to ins
 `Canvas/Panel/XPinfoPanel/`\
 It shows the XP info of how much XP to get a specific material and also building. A `xpInfo.cs` script was used to trigger the pop up.
 
-## Main Scene
+## Main Building Scene
 Everything looks the same as other customisation scene apart from the buildings. A square box of 4 buttons is added to indicate which building to change. Each building contains of 4 different shapes in unity scene. The set active method is used for showing the specific building which is chosen by the user and hide other buildings. In order to change materials, a `whichBuilding` method `ColorPicker.cs` is used to determine which building the user has chosen to hold the specific building's MeshRenderer and change it's material. A up and down button is implemented to let the user increase or decrease a specific building. It is using `ChangeHeight.cs`. In order to change height, we also need to get which building has chosen from the user. By each increasing height, the tower scale is increased by 25; tower position is increased by 0.125; roof position is increased by 0.25. The ratio of towerScale:roofPosition:towerPosition is 200:2:1. The maximum height variable in `ChangeHeight.cs` can be changed to change the maximum height.
 
 # Problems Experienced during development
