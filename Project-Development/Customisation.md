@@ -17,6 +17,8 @@ To store the data on the current users buildings a list named building_stats is 
 - height
 
 Primary and Secondary colour store integer code representations of the Materials that will customise the different building models. Model again is a integer code that represents the users choice of building model for the given subject. Building_xp is an integer for the xp gained for the specific subject. Height is a field that represents the users chosen height when customising the buildings (note only the main building is able to change in height). In total there are currently 12 entries in this building_stats list. The first 4 represent the four towers of the main building, and the other 8 each represent 1 of the subject buildings.
+###### Temp Data
+There is an array of temp data that is used to store the players choices as they customise a building. Once the user is happy with their decision they click the confirm button in the scene and the data stored in this array is sent to the more permanent building_stats list.
 
 #### CodeConverter.cs
 Codeconverter.cs is a script that is used to provide a persistant method for retrieving data without the need to repeat multitudes of code.
