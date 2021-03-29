@@ -1,5 +1,5 @@
 ## General
-To have the Unity side of the app interface with our database we are making use of the built-in UnityWebRequest library. This library supplies methods for generating the GET, PUT and DELETE requests we require. Below I have outlined the different requests and there uses grouped by their type.
+To have the Unity side of the app interface with our database we are making use of the built-in [UnityWebRequest](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html) library. This library supplies methods for generating the GET, PUT and DELETE requests we require. Below I have outlined the different requests and there uses grouped by their type.
 
 ## USERS
 The User table deals with any data stored on a single user such as all of their personal details and the data on each of their buildings.
