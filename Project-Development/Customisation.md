@@ -1,27 +1,36 @@
-## Initial Design
-##### Manipulating Objects
-The first version of the demo consisted of a scene with a cube object which when buttons were pressed on the UI, would change colour by setting new RGB values for the cube, and also increase the size/dimensions by incrementing the scale of the cube in a single XYZ direction.
+# Customisation
 
-Iterating on this demo, the second version improved the colour changing so that instead of hard-coding RGB values into the scripts, now the buttons would be passed as objects to the function, which would then take the colour of the button from its properties and set the cube colour to match.
+[[_TOC_]]
 
-## Production Design
-##### Dictionaries
-There are three dictionaries; Subject_Map, Materials_Map and BuildingName_Map
-- Subject_Map maps the names of the different subject scenes to an index integer which gives the list index for the specific building in building_stats
-- Materials_Map maps our decided codes for each material to the actual Unity representation of the material. ie 003 -> Matte Red, 201 -> Emissive Blue
-- BuildingName_Map maps the unique model codes to the name for the model. ie 111 -> Eisle, 52 -> PC Tower
-##### User_Data -> building_stats
-building_stats is a list where each entry stores the data associated with a single subjects building (primary colour, secondary colour, model number, height and building specific xp) In total there are currently 12 buildings; the four main building towers and eight subject buildings
+## Fundamentals
 
-## Subject Buildings
-Once the decision was made to change to models Joe would create in Blender, we had to learn how to work with these custom models rather than the Unity generated Cube, Sphere, Cylinder ect.
-##### Working with Materials
-The first change to be made was the fact that we would need to change the materials in the models meshRenderer rather than before where the colour of the attached material was being changed. To do this the code reads the integer code from the primary and secondary colour fields in the building_stats list and passes these values to the Materials_Map dictionary to retrieve the correct materials. An instance is taken of these materials so the name can be changed to mark whether it is going into the primary or secondary slot. This is because some models have more than the two materials in their meshrenderers and the code needs to know how to identify which material to replace when the user updates the customisation choices.
-##### Swapping models
-Swapping models is done by looping through the list of models for each subject and checking its index. If this index matches the model code in the model value from building_stats then the correct model is selected so that is made active in the scene while the other models are made in-active
+#### User_Data.cs
+User_Data.cs is a script the is used to provide a persistant method for accessing the data a player requires to run the app.
+###### Player Data
+The player data is mainly used for storing the Username (which is displayed to the user on a couple of scene) and the UserID which is important as it is the main method for identifying the user in any API calls that are made to the backend.
+###### Building Data
+To store the data on the current users buildings a list named building_stats is used. This list contains five fields:
+- primary_colour
+- secondary_colour
+- model
+- building_xp
+- height
 
-## Main Buildings
-##### Multi-Tower Buildings
-The largest challenge of the Main Building was the fact that it basically consisted of 4 Subject Towers in a single point. To correct this modified versions of the load_customisation scripts and model_switch scripts were created which were attached to a parent object that contained the models for each of the main building towers. This parent object is iterated over thereby accessing each of the towers and applying the customisation choices to them.
-##### Adding Height
-Another challenge of the main building was the fact that it contains a feature that the other buildings do not - it can change its height. To do this a new attribute was added to the building class. When the user has selected a height and the main scene is being loaded the towers are all reset to a known starting height and scale so that the changes are done in a controlled way. Then the height value selected by the user is scaled to better fit the mainscene and applied to each tower. Then because of the way Unity does changes in scale the positions of the tower and roof have to be moved so that they match the position of the unmoving base part of the model.
+Primary and Secondary colour store integer code representations of the Materials that will customise the different building models. Model again is a integer code that represents the users choice of building model for the given subject. Building_xp is an integer for the xp gained for the specific subject. Height is a field that represents the users chosen height when customising the buildings (note only the main building is able to change in height). In total there are currently 12 entries in this building_stats list. The first 4 represent the four towers of the main building, and the other 8 each represent 1 of the subject buildings.
+
+#### CodeConverter.cs
+Codeconverter.cs is a script that is used to provide a persistant method for retrieving data without the need to repeat multitudes of code.
+###### subject_map
+This dictionary is used to change a given subject name into the corresponding index that subject holds in the building_stats list in User_Data. This is required as when a user is customising a building in the menu, the wider app has no bearing on what this building is representing on a data level. The dictionary is used before applying the data in the temp variables to building_stats by reading the name of the current scene (which will be the name of a subject) which is given to the map which returns the index for the given subject in building_stats.
+###### materials_map
+This dictionary is used to change a given numerical code into the Unity Material object that will 'customise' the model. This is extremely helpful as it provides quick lookup of these Material objects. Each code is a 3 digit number for example; 003 -> Matte Red, 203 -> Emissive Yellow
+
+## Materials
+To customise a building model we access the models 'MeshRenderer'. In our instances, this is an array object where each index represents a different Material object slot for the model. To change the desired indexes of this array we iterate over the array and search the names of the attached Materials for the token '1' or '2' which indicate that it is the primary colour slot (1) or the secondary colour slot (2). Then using the materials_map dictionary outlined above, we use the code from building_stats for whichever building is in use and retrieve the correct Material. So that the custmisation works everytime, we take an instance of this Material as this lets us rename it without affecting other building models. We rename it to contain the search token '1' or '2' and then overwrite the index in the MeshRenderer array.
+
+## Models
+To change between building models a script on the main scene checks the current value in the given subjects Model field in building_stats. The script iterates over the number of models for the subject and the model whose index matches the value from the model field is set active, while the other models are made inactive.
+
+## Height
+To change the height of a main building tower the player uses + and - buttons to increment the height by steps of 1 from 0 to a maximum of 15. When the main scene is loaded and the height has to be displayed the 4 towers are first all set to the starting default heights. Then the value for the towers height is taken from the building_stats Height field and multiplies the scaling value to give the new scale for the tower. The value is then used again so that the roof of the tower can be re-positioned to correctly fit the new height of the tower.
+
