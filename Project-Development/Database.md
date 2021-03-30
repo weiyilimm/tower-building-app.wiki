@@ -56,9 +56,18 @@ Springboot is a large framework which has it's own syntax, programming style and
 
 However in the interest of preventing code of being worked due to fear of breakage here are some common questions and how to solve them.
 
-### Where do I add a new REST endpoint?
-If you want to add a new feature (for example you want to add a randomly generated xp code to be distributed to users) you most likely will be modifying the `Users table`. This means that your function should be placed in the UserController class. There are very few cases where this does not apply.
+#### Where do I add a new feature?
+If you want to add a new feature (for example you want to add a randomly generated xp code to be distributed to users) you most likely will be modifying the `Users table`. This means that your function should be placed in the `UserController` class. There are very few cases where this does not apply.
 
+#### How do I add a new table?
+By convention, you would add a class to the models folder and annotate the it with @Entity. Then you would go on to define the attributes (which represent the columns). A good example of this is the `Users` table. It is simple and contains all the basic components required to get a table up and running.
+
+#### How do I add a new column to the table?
+Each column in is represented as an attribute in a class. In order to add new column you simply need to add a new variable and declare its type. This also is the same way you can *remove* a column from the table
+
+However it advisable to avoid modifying the tables in the database as much can. This is because it is possible to damage or corrupt one or more tables accidentally which may lead to the entire user base losing their data.
+
+If modifications are required, please make sure the database is properly backed up.
 
 
 
