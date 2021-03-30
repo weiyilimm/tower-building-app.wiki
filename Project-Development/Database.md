@@ -76,10 +76,6 @@ If modifications are required, please make sure the database is properly backed 
 
 
 
-# Heroku username & password
-- uni.builder17@gmail.com
-- UniPSD#17Builder
-
 # How to change data in Database?
 - Download a user friendly database GUI, pgAdmin4 from https://www.pgadmin.org/download/
 - Open the pgAdmin4, click `Add New Server` from dashboard
