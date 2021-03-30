@@ -13,15 +13,58 @@ There are three levels to an application. Front-end (the customer facing code), 
 The database used in this project is **PostgreSQL**. This was due to the large amount of support available as well as it's syntax similarity to other SQL based databases such as MySql.
 
 ### Data Access Mechanism 
-A mostly agreed on concept of back-end design is that **all the logic happens in the back-end**. The front-end and database should only exist to give requests and store results respectively.
+All the data in the database should be viewed/modified using the in App API's. The main exception to this rule
+is deleting a user. This should be done by your DBA (database adminstrator). Instructions on how to do are at the bottom of the wiki.
 
-That means we must not only be able to access the database (which remember is a completely separate technology which almost always uses a different language) but also choose whether to send an item in to begin with. For example instead of sending data that violates a foreign key restriction and then relying on the database to throw an error, the back-end runs it's own checks and sends viable data.
 
-In order to do this, we use a **technology called a hibernate** which allows us to directly access and manipulate  the database using it's inbuilt methods (dependency injectors). 
+
+## Structure
+Application code is stored in the`com.example.towerbuilderspring` within the `main` folder. This is where the all the actual programming is done.
+
+Code for the test suite is store in the `test` folder. Currently there are no application tests however all relevant unit tests have been written and well documented and should be used to understand the possible output paths of each function
+
+Global configuration files (such as where the database is hosted, what port is it running on, which email to use for automated emails) and all stored and set in `application.properties` which lies within `backend\src\main\resources\' 
+
+Finally `pom.xml` contains all the external libraries that are being used (and hence need to be downloaded). This is a maven file that needs to be run before the first time you run the application to make sure you install the necessary dependencies.
+
+### Application Code
+There are 3 main folders `controller` `model` `repository`. Within these are all of the backends tables and how they are to be accessed via unity (API)
+
+#### Model
+This is where all of the tables are defined. Each table is it's own separate class (for example Users) and it's columns and keys are defined within it.
+
+#### Repository
+Each model has it's own respective repository. This is where all of the methods to access that particular table are defined. Here if have made sure that each repository extends `JpaRepository`. This means all of the CRUD methods are available implicitly  (such as search by primary key) without having to be manually defined.
+In here you may see some additional methods (e.g. `Users findByUserName(String name)`). These are custom methods to make searching easier.
+
+#### Controller
+This contains all the REST API endpoints (i.e. the urls that unity will call to access the data). This is where bulk of the coding is expected to take place after the handover. 
+Here each url is mapped to a  function containing the type of request (GET, POST and PUT) as annotation and the actual logic in body of the function. 
+
+Currently there are 3 Controllers, 2 for the two main tables (`UserController` and `FriendController`) and one to deal with authentication `UserLoginController`.
+
+The remaining two folders are `config` and `service`.
+
+#### Service
+This contains all the helper functions for the codebase. Here you'll find all the user athentication logic (including creating the OTP and encrypting and decrypting it) as well as the where the email is actually built.
+
+#### Config
+This contains the starter code in order to allow implementation of JWT authentication down. While this is recommended from a security point of view, it does not effect any of the functionality of the app and can hence can be ignored until it decided to implement the feature.
+
+## Basic How to Guide
+Springboot is a large framework which has it's own syntax, programming style and structure. Hence we would recommended studying it before making/adding any major modifications to the codebase. 
+
+However in the interest of preventing code of being worked due to fear of breakage here are some common questions and how to solve them.
+
+### Where do I add a new REST endpoint?
+If you want to add a new feature (for example you want to add a randomly generated xp code to be distributed to users) you most likely will be modifying the `Users table`. This means that your function should be placed in the UserController class. There are very few cases where this does not apply.
+
+
+
+
  
 
 
-## High Level Structure
 
 
 # Heroku username & password
