@@ -124,3 +124,34 @@
 **Cameron - 13**
  - Customisation for main building
  - Unity side API
+
+## Customer Day 6
+**Joe - 12**
+ - Implemented Tests
+ - Code Coverage Report
+ - Fixed search bar bug
+ - minor changes to font and UI positions
+ - 9 pages worth of dissertation
+**Wei - 12**
+ - Database Deploy CICD
+ - Quality of life timer improvements
+ - last minute changes
+ - user authentication - UI
+ - Search Bar
+**Reuben - 12**
+ - tests
+ - Fixed sound system
+ - implemented new sounds
+ - Fixed ray casting issues
+**Vedant - 12**
+ - user authentication
+ - forgot password feature
+ - OTP encryption
+ - made fixes in correspondence with tests
+ - made API requests secure
+**Cameron - 12**
+ - last minute changes
+ - helping on API
+ - refactoring
+ - Unity user registration
+ - View other peoples worlds
