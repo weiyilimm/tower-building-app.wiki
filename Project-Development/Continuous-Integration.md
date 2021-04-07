@@ -9,10 +9,6 @@
 - 3 stages
 - `Test->Build->Deploy`
 
-## Heroku username & password
-- uni.builder17@gmail.com
-- UniPSD#17Builder
-
 ## What is test?
 - Use to check whether Heroku's PostgreSQL is working or not
 - All the database credentials can be viewed in [HERE](https://data.heroku.com/datastores/57f58b0a-5d27-4292-95cd-eadd01859eaa#administration)
